@@ -1,0 +1,179 @@
+# CI/CD configuration for SemantiCoder
+
+ci:
+  # Enable mutation testing in CI
+  enabled: true
+  
+  # Quality thresholds
+  min_mutation_score: 0.75        # Minimum mutation score to pass
+  min_test_strength: 0.80         # Minimum test strength
+  max_timeout_ratio: 0.10         # Maximum ratio of timeouts
+  
+  # Mutation generation limits
+  max_mutations: 150              # Maximum mutations per run
+  max_mutations_per_file: 20      # Maximum mutations per file
+  timeout: 1800                   # Total timeout (30 minutes)
+  
+  # Test execution
+  test_command: "npm test"        # Command to run tests
+  test_timeout: 300               # Timeout per test run (5 minutes)
+  parallel_workers: 6             # Number of parallel test runners
+  fail_fast: false               # Continue testing after first failure
+  
+  # File filtering
+  include_patterns:
+    - "src/**/*.js"
+    - "src/**/*.ts"
+    - "src/**/*.jsx"
+    - "src/**/*.tsx"
+    - "lib/**/*.js"
+    - "lib/**/*.ts"
+    - "app/**/*.js"
+    - "app/**/*.ts"
+  
+  exclude_patterns:
+    - "node_modules/**"
+    - "dist/**"
+    - "build/**"
+    - "coverage/**"
+    - "*.min.js"
+    - "*.bundle.js"
+    - "test/**"
+    - "tests/**"
+    - "spec/**"
+    - "__tests__/**"
+    - "**/*.test.js"
+    - "**/*.test.ts"
+    - "**/*.spec.js"
+    - "**/*.spec.ts"
+    - "**/*.d.ts"
+    - "webpack.config.js"
+    - "rollup.config.js"
+    - "babel.config.js"
+    - ".eslintrc.js"
+  
+  # Incremental analysis
+  incremental_mode: true          # Only analyze changed files
+  base_branch: "main"            # Base branch for comparison
+  only_changed_files: true       # Only mutate changed files
+  
+  # Reporting
+  report_format: "json"          # json, xml, html, github
+  report_path: "reports/mutation-testing"
+  generate_html_report: true
+  generate_json_report: true
+  generate_junit_xml: true
+  
+  # GitHub integration
+  github_integration:
+    enabled: true
+    create_pr_comment: true      # Post results as PR comment
+    update_check_status: true    # Update PR check status
+    comment_template: |
+      ## 🧬 Mutation Testing Results
+      
+      **Mutation Score:** {{mutation_score}}% ({{killed_mutations}}/{{total_mutations}})
+      
+      {{#if passed}}
+      ✅ **Quality Gate Passed**
+      {{else}}
+      ❌ **Quality Gate Failed**
+      {{/if}}
+      
+      ### Summary
+      - **Killed Mutations:** {{killed_mutations}}
+      - **Survived Mutations:** {{survived_mutations}}
+      - **Timeout Mutations:** {{timeout_mutations}}
+      - **Error Mutations:** {{error_mutations}}
+      
+      {{#if failed_quality_checks}}
+      ### Quality Issues
+      {{#each failed_quality_checks}}
+      - {{this}}
+      {{/each}}
+      {{/if}}
+  
+  # Slack/Teams notifications
+  notifications:
+    slack:
+      enabled: false
+      webhook_url: null
+      channel: "#ci-notifications"
+    
+    teams:
+      enabled: false
+      webhook_url: null
+  
+  # Performance optimization
+  cache_enabled: true
+  cache_key_prefix: "semanticoder-ci"
+  parallel_file_processing: true
+  
+  # Quality gates
+  quality_gates:
+    - name: "minimum_mutation_score"
+      threshold: 0.75
+      operator: ">="
+      
+    - name: "maximum_timeout_ratio"
+      threshold: 0.10
+      operator: "<="
+      
+    - name: "minimum_test_strength"
+      threshold: 0.80
+      operator: ">="
+
+# Model configuration for CI
+model:
+  model_name: "semanticoder/codet5p-js-mutation"  # Optimized model for CI
+  max_length: 256                                 # Shorter for faster processing
+  temperature: 0.6                                # Lower temperature for consistency
+
+# Mutation configuration for CI
+mutation:
+  # Fast mutation generation
+  num_mutations: 10
+  max_mutations_per_location: 2
+  diversity_threshold: 0.7
+  
+  # Enabled mutation types (subset for speed)
+  enabled_mutations:
+    - "arithmetic_operator"
+    - "logical_operator"
+    - "relational_operator"
+    - "literal_value"
+    - "variable_reference"
+  
+  # Strict validation for CI
+  filter_invalid_syntax: true
+  filter_duplicate_mutations: true
+  filter_trivial_mutations: true
+  validate_semantics: true
+  validate_types: true
+  
+  # Quality control
+  min_semantic_score: 0.7
+  max_compilation_errors: 0
+  max_runtime_errors: 1
+
+# Environment-specific settings
+environments:
+  github_actions:
+    parallel_workers: 2          # GitHub Actions has limited resources
+    timeout: 1200               # 20 minutes for GitHub Actions
+    max_mutations: 100
+  
+  jenkins:
+    parallel_workers: 8          # Jenkins typically has more resources
+    timeout: 2400               # 40 minutes for Jenkins
+    max_mutations: 200
+    
+  gitlab_ci:
+    parallel_workers: 4
+    timeout: 1800               # 30 minutes for GitLab CI
+    max_mutations: 150
+  
+  local:
+    parallel_workers: 6
+    timeout: 3600               # 1 hour for local development
+    max_mutations: 300

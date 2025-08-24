@@ -1,0 +1,251 @@
+# Default configuration for SemantiCoder framework
+
+# Model configuration
+model:
+  model_name: "Salesforce/codet5p-770m"
+  max_length: 512
+  hidden_size: 768
+  num_attention_heads: 12
+  num_hidden_layers: 12
+  intermediate_size: 3072
+  
+  # Encoder settings
+  encoder_layers: 6
+  encoder_attention_heads: 8
+  encoder_hidden_size: 512
+  
+  # Multi-modal fusion
+  ast_embedding_size: 256
+  type_embedding_size: 128
+  fusion_method: "attention"  # "attention", "concat", "gated"
+  
+  # Semantic constraint layer
+  constraint_hidden_size: 256
+  constraint_layers: 2
+  semantic_weight: 0.4
+  type_weight: 0.3
+  context_weight: 0.3
+  
+  # Attention mechanisms
+  local_attention_window: 64
+  global_attention_layers: [3, 6, 9]
+  structural_attention_heads: 4
+  
+  # Generation settings
+  temperature: 0.7
+  top_k: 50
+  top_p: 0.9
+  repetition_penalty: 1.1
+  max_new_tokens: 128
+  
+  # Dropout and regularization
+  dropout_rate: 0.1
+  attention_dropout: 0.1
+  hidden_dropout: 0.1
+  layer_norm_eps: 1e-5
+  
+  # Device and performance
+  device: "auto"
+  mixed_precision: true
+  gradient_checkpointing: false
+
+# Training configuration
+training:
+  # General training settings
+  batch_size: 8
+  eval_batch_size: 16
+  learning_rate: 5e-5
+  weight_decay: 0.01
+  warmup_steps: 1000
+  max_steps: 50000
+  eval_steps: 1000
+  save_steps: 5000
+  logging_steps: 100
+  
+  # Optimizer settings
+  optimizer: "adamw"
+  adam_beta1: 0.9
+  adam_beta2: 0.999
+  adam_epsilon: 1e-8
+  max_grad_norm: 1.0
+  
+  # Learning rate schedule
+  lr_scheduler: "cosine"
+  num_train_epochs: 10
+  
+  # Data settings
+  max_train_samples: null
+  max_eval_samples: null
+  dataloader_num_workers: 4
+  
+  # Pretraining stage
+  pretrain_epochs: 5
+  pretrain_learning_rate: 1e-4
+  pretrain_batch_size: 16
+  
+  # Supervised fine-tuning stage
+  supervised_epochs: 3
+  supervised_learning_rate: 3e-5
+  supervised_batch_size: 8
+  
+  # Reinforcement learning stage
+  rl_epochs: 2
+  rl_learning_rate: 1e-5
+  rl_batch_size: 4
+  ppo_epochs: 4
+  ppo_clip_range: 0.2
+  value_loss_coef: 0.5
+  entropy_coef: 0.01
+  
+  # Loss function weights
+  reconstruction_weight: 1.0
+  semantic_loss_weight: 0.5
+  type_loss_weight: 0.3
+  context_loss_weight: 0.2
+  
+  # Evaluation settings
+  eval_strategy: "steps"
+  metric_for_best_model: "eval_loss"
+  greater_is_better: false
+  early_stopping_patience: 5
+  
+  # Logging and checkpointing
+  output_dir: "outputs"
+  logging_dir: "logs"
+  run_name: null
+  report_to: ["wandb"]
+  
+  # Hardware and performance
+  fp16: false
+  bf16: true
+  gradient_accumulation_steps: 1
+  dataloader_pin_memory: true
+
+# Mutation generation configuration
+mutation:
+  # Generation parameters
+  num_mutations: 10
+  max_mutations_per_location: 3
+  min_mutation_distance: 5
+  diversity_threshold: 0.8
+  
+  # Mutation types
+  enabled_mutations:
+    - "arithmetic_operator"
+    - "logical_operator"
+    - "relational_operator"
+    - "assignment_operator"
+    - "unary_operator"
+    - "conditional_expression"
+    - "function_call"
+    - "variable_reference"
+    - "literal_value"
+    - "type_annotation"
+  
+  # Filtering and validation
+  filter_invalid_syntax: true
+  filter_duplicate_mutations: true
+  filter_trivial_mutations: true
+  validate_semantics: true
+  validate_types: true
+  
+  # Semantic constraints
+  preserve_function_signature: true
+  preserve_variable_scope: true
+  preserve_type_safety: true
+  preserve_control_flow: false
+  
+  # Targeting strategies
+  target_strategy: "attention"  # "attention", "random", "coverage", "complexity"
+  attention_threshold: 0.5
+  complexity_weight: 0.3
+  coverage_weight: 0.4
+  attention_weight: 0.3
+  
+  # Template-based generation
+  use_templates: true
+  template_probability: 0.6
+  custom_templates: []
+  
+  # Quality control
+  min_semantic_score: 0.6
+  max_compilation_errors: 0
+  max_runtime_errors: 2
+
+# CI/CD integration configuration
+ci:
+  # General CI settings
+  enabled: true
+  threshold: 0.8
+  max_mutations: 100
+  timeout: 3600  # 1 hour
+  
+  # Test execution
+  test_command: "npm test"
+  test_timeout: 300  # 5 minutes
+  parallel_workers: 4
+  fail_fast: false
+  
+  # Reporting
+  report_format: "json"
+  report_path: "reports/mutation-report"
+  generate_html_report: true
+  generate_json_report: true
+  
+  # GitHub integration
+  github_token: null
+  create_pr_comment: true
+  update_check_status: true
+  
+  # Quality gates
+  min_mutation_score: 0.7
+  min_test_strength: 0.8
+  max_timeout_ratio: 0.1
+  
+  # Filtering
+  exclude_patterns:
+    - "node_modules/**"
+    - "dist/**"
+    - "build/**"
+    - "*.min.js"
+    - "test/**"
+    - "tests/**"
+    - "**/*.test.js"
+    - "**/*.spec.js"
+  
+  include_patterns:
+    - "src/**/*.js"
+    - "src/**/*.ts"
+    - "lib/**/*.js"
+    - "lib/**/*.ts"
+  
+  # Incremental analysis
+  incremental_mode: true
+  base_commit: null
+  only_changed_files: true
+
+# Inference configuration
+inference:
+  # Performance settings
+  batch_size: 4
+  max_concurrent_requests: 10
+  use_cache: true
+  cache_size: 1000
+  
+  # Generation settings
+  do_sample: true
+  temperature: 0.7
+  top_k: 50
+  top_p: 0.9
+  num_beams: 1
+  early_stopping: true
+  
+  # Quality control
+  validate_output: true
+  filter_duplicates: true
+  min_quality_score: 0.5
+  
+  # Async settings
+  async_enabled: true
+  max_queue_size: 100
+  worker_timeout: 300

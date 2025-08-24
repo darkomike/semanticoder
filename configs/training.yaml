@@ -1,0 +1,149 @@
+# Training configuration for SemantiCoder
+
+model:
+  model_name: "Salesforce/codet5p-770m"
+  max_length: 512
+  encoder_hidden_size: 512
+  encoder_layers: 6
+  encoder_attention_heads: 8
+  temperature: 0.8
+  dropout_rate: 0.1
+
+training:
+  # Three-stage training pipeline
+  
+  # Stage 1: Pretraining
+  pretrain_epochs: 10
+  pretrain_learning_rate: 1e-4
+  pretrain_batch_size: 16
+  pretrain_warmup_steps: 2000
+  
+  # Stage 2: Supervised Fine-tuning
+  supervised_epochs: 5
+  supervised_learning_rate: 3e-5
+  supervised_batch_size: 8
+  supervised_warmup_steps: 500
+  
+  # Stage 3: Reinforcement Learning
+  rl_epochs: 3
+  rl_learning_rate: 1e-5
+  rl_batch_size: 4
+  ppo_epochs: 4
+  ppo_clip_range: 0.2
+  value_loss_coef: 0.5
+  entropy_coef: 0.01
+  
+  # General settings
+  max_steps: 100000
+  eval_steps: 2000
+  save_steps: 10000
+  logging_steps: 100
+  
+  # Optimizer
+  optimizer: "adamw"
+  weight_decay: 0.01
+  max_grad_norm: 1.0
+  
+  # Learning rate scheduling
+  lr_scheduler: "cosine"
+  warmup_ratio: 0.1
+  
+  # Loss weights
+  reconstruction_weight: 1.0
+  semantic_loss_weight: 0.5
+  type_loss_weight: 0.3
+  context_loss_weight: 0.2
+  
+  # Hardware optimization
+  fp16: false
+  bf16: true
+  gradient_accumulation_steps: 2
+  dataloader_num_workers: 8
+  dataloader_pin_memory: true
+  
+  # Evaluation
+  eval_strategy: "steps"
+  evaluation_strategy: "steps"
+  metric_for_best_model: "eval_mutation_quality"
+  greater_is_better: true
+  early_stopping_patience: 10
+  
+  # Output
+  output_dir: "outputs/training"
+  logging_dir: "logs/training"
+  run_name: "semanticoder_training"
+  report_to: ["wandb", "tensorboard"]
+  
+  # Checkpointing
+  save_total_limit: 5
+  save_strategy: "steps"
+  load_best_model_at_end: true
+
+# Data configuration
+data:
+  # Dataset paths
+  train_data_path: "data/train"
+  eval_data_path: "data/eval"
+  test_data_path: "data/test"
+  
+  # Data preprocessing
+  max_source_length: 512
+  max_target_length: 128
+  preprocessing_num_workers: 8
+  
+  # Data augmentation
+  enable_augmentation: true
+  augmentation_probability: 0.3
+  noise_ratio: 0.05
+  
+  # Validation split
+  validation_split: 0.1
+  test_split: 0.1
+  
+  # Filtering
+  min_code_length: 10
+  max_code_length: 2048
+  filter_duplicates: true
+
+# Reward function for RL training
+reward:
+  # Reward components and weights
+  fault_detection_weight: 0.4      # w1: Ability to detect faults
+  test_coverage_weight: 0.3        # w2: Code coverage improvement
+  mutation_diversity_weight: 0.2   # w3: Diversity of mutations
+  compilation_weight: 0.1          # w4: Successful compilation
+  
+  # Reward scaling
+  base_reward: 0.0
+  max_reward: 1.0
+  min_reward: -0.5
+  
+  # Penalty factors
+  syntax_error_penalty: -0.8
+  semantic_error_penalty: -0.6
+  trivial_mutation_penalty: -0.4
+  duplicate_penalty: -0.3
+
+# Monitoring and logging
+monitoring:
+  # Metrics to track
+  track_metrics:
+    - "mutation_quality_score"
+    - "semantic_similarity"
+    - "type_safety_score"
+    - "compilation_success_rate"
+    - "test_detection_rate"
+    - "training_loss"
+    - "evaluation_loss"
+    - "learning_rate"
+    - "gradient_norm"
+  
+  # Logging frequency
+  log_metrics_every: 100
+  evaluate_every: 1000
+  save_model_every: 5000
+  
+  # Visualization
+  plot_attention_weights: true
+  save_generated_examples: true
+  examples_to_save: 10
