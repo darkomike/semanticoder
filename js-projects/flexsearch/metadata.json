@@ -1,0 +1,41 @@
+{
+  "name": "flexsearch",
+  "full_name": "nextapps-de/flexsearch",
+  "description": "Next-generation full-text search library for Browser and Node.js",
+  "stars": 13195,
+  "language": "JavaScript",
+  "url": "https://github.com/nextapps-de/flexsearch",
+  "topics": [
+    "elasticsearch",
+    "full-text-search",
+    "fulltext-search",
+    "fuzzy",
+    "fuzzy-search",
+    "javascript",
+    "javascript-library",
+    "nodejs",
+    "open-source",
+    "search",
+    "search-algorithm",
+    "search-engine",
+    "search-in-text",
+    "searching",
+    "searching-algorithms",
+    "web",
+    "web-worker"
+  ],
+  "mutation_score": 80,
+  "mutation_analysis": {
+    "arithmetic_ops": 191,
+    "logical_ops": 26,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 80,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T13:19:15.826596",
+  "selected_for": "mutation_testing_training_data"
+}

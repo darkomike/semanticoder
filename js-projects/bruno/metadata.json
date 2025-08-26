@@ -1,0 +1,26 @@
+{
+  "name": "bruno",
+  "full_name": "usebruno/bruno",
+  "description": "Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia)",
+  "stars": 36119,
+  "language": "JavaScript",
+  "url": "https://github.com/usebruno/bruno",
+  "topics": [
+    "api-client",
+    "api-testing",
+    "automation",
+    "developer-tools",
+    "git",
+    "graphql-client",
+    "http-client",
+    "javascript",
+    "openapi",
+    "openapi3",
+    "opensource",
+    "rest-api",
+    "testing",
+    "testing-tools"
+  ],
+  "downloaded_at": "2025-08-10T12:10:15.200930",
+  "files_extracted": 788
+}

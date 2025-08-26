@@ -1,0 +1,32 @@
+{
+  "name": "svelte-forms-lib",
+  "full_name": "tjinauyeung/svelte-forms-lib",
+  "description": "\ud83d\udcdd. A lightweight library for managing forms in Svelte",
+  "stars": 609,
+  "language": "JavaScript",
+  "url": "https://github.com/tjinauyeung/svelte-forms-lib",
+  "topics": [
+    "form-validation",
+    "forms",
+    "library",
+    "svelte",
+    "svelte-v3",
+    "typescript",
+    "validation",
+    "yup"
+  ],
+  "mutation_score": 70,
+  "mutation_analysis": {
+    "arithmetic_ops": 31,
+    "logical_ops": 0,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 70,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T14:04:19.809409",
+  "selected_for": "mutation_testing_training_data"
+}

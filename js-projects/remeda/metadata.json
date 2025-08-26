@@ -1,0 +1,28 @@
+{
+  "name": "remeda",
+  "full_name": "remeda/remeda",
+  "description": "A utility library for JavaScript and TypeScript.",
+  "stars": 5090,
+  "language": "TypeScript",
+  "url": "https://github.com/remeda/remeda",
+  "topics": [
+    "functional",
+    "programming",
+    "typescript",
+    "utility"
+  ],
+  "mutation_score": 70,
+  "mutation_analysis": {
+    "arithmetic_ops": 782,
+    "logical_ops": 87,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 70,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T14:54:07.023515",
+  "selected_for": "mutation_testing_training_data"
+}

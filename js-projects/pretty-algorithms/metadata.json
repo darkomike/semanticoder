@@ -1,0 +1,29 @@
+{
+  "name": "pretty-algorithms",
+  "full_name": "jiayihu/pretty-algorithms",
+  "description": "\ud83c\udf0a Pretty, common and useful algorithms with modern JS and beautiful tests",
+  "stars": 2187,
+  "language": "TypeScript",
+  "url": "https://github.com/jiayihu/pretty-algorithms",
+  "topics": [
+    "algorithms",
+    "binary-trees",
+    "computer-science",
+    "sort",
+    "sorting-algorithms"
+  ],
+  "mutation_score": 80,
+  "mutation_analysis": {
+    "arithmetic_ops": 42,
+    "logical_ops": 5,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 80,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T12:35:33.198713",
+  "selected_for": "mutation_testing_training_data"
+}

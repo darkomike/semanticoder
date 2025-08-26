@@ -1,0 +1,36 @@
+{
+  "name": "vue-composable",
+  "full_name": "pikax/vue-composable",
+  "description": "Vue composition-api composable components. i18n, validation, pagination, fetch, etc. +50 different composables",
+  "stars": 1184,
+  "language": "TypeScript",
+  "url": "https://github.com/pikax/vue-composable",
+  "topics": [
+    "breakpoint",
+    "composition-api",
+    "hooks",
+    "pagination",
+    "tailwindcss",
+    "typescript",
+    "utility-library",
+    "validation",
+    "vue",
+    "vue-next",
+    "vue3",
+    "vuejs"
+  ],
+  "mutation_score": 70,
+  "mutation_analysis": {
+    "arithmetic_ops": 281,
+    "logical_ops": 73,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 70,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T14:44:11.190921",
+  "selected_for": "mutation_testing_training_data"
+}

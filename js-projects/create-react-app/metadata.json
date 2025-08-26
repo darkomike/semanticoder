@@ -1,0 +1,15 @@
+{
+  "name": "create-react-app",
+  "full_name": "facebook/create-react-app",
+  "description": "Set up a modern web app by running one command.",
+  "stars": 103417,
+  "language": "JavaScript",
+  "url": "https://github.com/facebook/create-react-app",
+  "topics": [
+    "build-tools",
+    "react",
+    "zero-configuration"
+  ],
+  "downloaded_at": "2025-08-10T11:32:35.688042",
+  "files_extracted": 225
+}

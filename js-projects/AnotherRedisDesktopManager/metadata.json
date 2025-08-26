@@ -1,0 +1,17 @@
+{
+  "name": "AnotherRedisDesktopManager",
+  "full_name": "qishibo/AnotherRedisDesktopManager",
+  "description": "\ud83d\ude80\ud83d\ude80\ud83d\ude80A faster, better and more stable Redis desktop manager [GUI client], compatible with Linux, Windows, Mac.",
+  "stars": 32892,
+  "language": "JavaScript",
+  "url": "https://github.com/qishibo/AnotherRedisDesktopManager",
+  "topics": [
+    "redis",
+    "redis-client",
+    "redis-cluster",
+    "redis-desktop-manager",
+    "redis-gui"
+  ],
+  "downloaded_at": "2025-08-10T12:27:20.268611",
+  "files_extracted": 32
+}

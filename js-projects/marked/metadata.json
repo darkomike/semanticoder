@@ -1,0 +1,30 @@
+{
+  "name": "marked",
+  "full_name": "markedjs/marked",
+  "description": "A markdown parser and compiler. Built for speed.",
+  "stars": 35331,
+  "language": "TypeScript",
+  "url": "https://github.com/markedjs/marked",
+  "topics": [
+    "commonmark",
+    "compiler",
+    "gfm",
+    "hacktoberfest",
+    "markdown",
+    "parser"
+  ],
+  "mutation_score": 70,
+  "mutation_analysis": {
+    "arithmetic_ops": 307,
+    "logical_ops": 155,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 70,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T14:52:28.850081",
+  "selected_for": "mutation_testing_training_data"
+}

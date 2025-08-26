@@ -1,0 +1,22 @@
+{
+  "name": "standard",
+  "full_name": "standard/standard",
+  "description": "\ud83c\udf1f JavaScript Style Guide, with linter & automatic code fixer",
+  "stars": 29340,
+  "language": "JavaScript",
+  "url": "https://github.com/standard/standard",
+  "topics": [
+    "development",
+    "ecmascript",
+    "es6",
+    "eslint",
+    "javascript",
+    "linter",
+    "nodejs",
+    "standard",
+    "static-code-analysis",
+    "style-guide"
+  ],
+  "downloaded_at": "2025-08-10T12:39:56.267479",
+  "files_extracted": 7
+}

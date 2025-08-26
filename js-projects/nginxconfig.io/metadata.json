@@ -1,0 +1,32 @@
+{
+  "name": "nginxconfig.io",
+  "full_name": "digitalocean/nginxconfig.io",
+  "description": "\u2699\ufe0f NGINX config generator on steroids \ud83d\udc89",
+  "stars": 28164,
+  "language": "JavaScript",
+  "url": "https://github.com/digitalocean/nginxconfig.io",
+  "topics": [
+    "cdn",
+    "digitalocean",
+    "digitalocean-community-tools",
+    "drupal",
+    "gzip",
+    "hacktoberfest",
+    "hsts",
+    "http2",
+    "https",
+    "letsencrypt",
+    "nginx",
+    "nginx-configs",
+    "nginx-configuration",
+    "php-fpm",
+    "rate-limiting",
+    "security",
+    "security-headers",
+    "ssl",
+    "ssl-certificate",
+    "wordpress"
+  ],
+  "downloaded_at": "2025-08-10T12:44:06.557752",
+  "files_extracted": 446
+}

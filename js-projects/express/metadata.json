@@ -1,0 +1,16 @@
+{
+  "name": "express",
+  "full_name": "expressjs/express",
+  "description": "Fast, unopinionated, minimalist web framework for node.",
+  "stars": 67492,
+  "language": "JavaScript",
+  "url": "https://github.com/expressjs/express",
+  "topics": [
+    "express",
+    "javascript",
+    "nodejs",
+    "server"
+  ],
+  "downloaded_at": "2025-08-10T11:38:30.986483",
+  "files_extracted": 131
+}

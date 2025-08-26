@@ -1,0 +1,30 @@
+{
+  "name": "utils.js",
+  "full_name": "Tinkoff/utils.js",
+  "description": "Fast, small and purely functional utility library",
+  "stars": 177,
+  "language": "TypeScript",
+  "url": "https://github.com/Tinkoff/utils.js",
+  "topics": [
+    "curry",
+    "lodash",
+    "perfomance",
+    "ramda",
+    "tinkoff",
+    "utils"
+  ],
+  "mutation_score": 50,
+  "mutation_analysis": {
+    "arithmetic_ops": 75,
+    "logical_ops": 42,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 50,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T15:10:35.334359",
+  "selected_for": "mutation_testing_training_data"
+}

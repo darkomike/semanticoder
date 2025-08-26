@@ -1,0 +1,30 @@
+{
+  "name": "data-structure-and-algorithms-with-ES6",
+  "full_name": "crizstian/data-structure-and-algorithms-with-ES6",
+  "description": "Data Structures and Algorithms using ES6",
+  "stars": 1043,
+  "language": "JavaScript",
+  "url": "https://github.com/crizstian/data-structure-and-algorithms-with-ES6",
+  "topics": [
+    "algorithm",
+    "data-structures",
+    "es6",
+    "javascript",
+    "search-algorithm",
+    "sorting-algorithms"
+  ],
+  "mutation_score": 80,
+  "mutation_analysis": {
+    "arithmetic_ops": 194,
+    "logical_ops": 109,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 80,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T13:04:11.413330",
+  "selected_for": "mutation_testing_training_data"
+}

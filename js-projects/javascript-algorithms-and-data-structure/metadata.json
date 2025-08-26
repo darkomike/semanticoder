@@ -1,0 +1,27 @@
+{
+  "name": "javascript-algorithms-and-data-structure",
+  "full_name": "Ren0503/javascript-algorithms-and-data-structure",
+  "description": "C\u1ea5u tr\u00fac d\u1eef li\u1ec7u v\u00e0 gi\u1ea3i thu\u1eadt cho JavaScript",
+  "stars": 202,
+  "language": "JavaScript",
+  "url": "https://github.com/Ren0503/javascript-algorithms-and-data-structure",
+  "topics": [
+    "algorithms",
+    "data-structures",
+    "javascript"
+  ],
+  "mutation_score": 80,
+  "mutation_analysis": {
+    "arithmetic_ops": 130,
+    "logical_ops": 13,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 80,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T12:29:24.813831",
+  "selected_for": "mutation_testing_training_data"
+}

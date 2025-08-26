@@ -1,0 +1,33 @@
+{
+  "name": "rambda",
+  "full_name": "selfrefactor/rambda",
+  "description": "Typescript focused FP library similar to Remeda and Ramda",
+  "stars": 1736,
+  "language": "JavaScript",
+  "url": "https://github.com/selfrefactor/rambda",
+  "topics": [
+    "fp",
+    "functional",
+    "functional-programming",
+    "functions",
+    "lodash",
+    "ramda",
+    "typescript",
+    "utility",
+    "utils"
+  ],
+  "mutation_score": 70,
+  "mutation_analysis": {
+    "arithmetic_ops": 1226,
+    "logical_ops": 2227,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 70,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T13:27:59.665965",
+  "selected_for": "mutation_testing_training_data"
+}

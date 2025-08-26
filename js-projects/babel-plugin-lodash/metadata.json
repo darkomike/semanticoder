@@ -1,0 +1,26 @@
+{
+  "name": "babel-plugin-lodash",
+  "full_name": "lodash/babel-plugin-lodash",
+  "description": "Modular Lodash builds without the hassle.",
+  "stars": 1954,
+  "language": "JavaScript",
+  "url": "https://github.com/lodash/babel-plugin-lodash",
+  "topics": [
+    "babel",
+    "lodash"
+  ],
+  "mutation_score": 50,
+  "mutation_analysis": {
+    "arithmetic_ops": 651,
+    "logical_ops": 32,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 50,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T14:55:14.219860",
+  "selected_for": "mutation_testing_training_data"
+}

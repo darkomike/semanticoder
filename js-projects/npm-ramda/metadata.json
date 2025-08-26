@@ -1,0 +1,23 @@
+{
+  "name": "npm-ramda",
+  "full_name": "typed-typings/npm-ramda",
+  "description": "TypeScript's type definitions for Ramda",
+  "stars": 382,
+  "language": "TypeScript",
+  "url": "https://github.com/typed-typings/npm-ramda",
+  "topics": [],
+  "mutation_score": 50,
+  "mutation_analysis": {
+    "arithmetic_ops": 136,
+    "logical_ops": 69,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 50,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T15:06:57.788941",
+  "selected_for": "mutation_testing_training_data"
+}

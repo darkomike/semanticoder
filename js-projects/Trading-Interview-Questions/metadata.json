@@ -1,0 +1,33 @@
+{
+  "name": "Trading-Interview-Questions",
+  "full_name": "mikinty/Trading-Interview-Questions",
+  "description": "Guide on how to prepare for quant trading roles out of college",
+  "stars": 786,
+  "language": "JavaScript",
+  "url": "https://github.com/mikinty/Trading-Interview-Questions",
+  "topics": [
+    "brainteasers",
+    "education",
+    "guide",
+    "interview",
+    "math",
+    "problem-solving",
+    "quant",
+    "stats",
+    "trading"
+  ],
+  "mutation_score": 70,
+  "mutation_analysis": {
+    "arithmetic_ops": 56,
+    "logical_ops": 73,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 70,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T13:32:49.624647",
+  "selected_for": "mutation_testing_training_data"
+}

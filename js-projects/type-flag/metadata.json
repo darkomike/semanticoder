@@ -1,0 +1,38 @@
+{
+  "name": "type-flag",
+  "full_name": "privatenumber/type-flag",
+  "description": "\u26f3\ufe0f Typed command-line arguments parser for Node.js",
+  "stars": 175,
+  "language": "TypeScript",
+  "url": "https://github.com/privatenumber/type-flag",
+  "topics": [
+    "argument-parser",
+    "argv",
+    "cli",
+    "cli-flags",
+    "command-line",
+    "flag",
+    "minimist",
+    "node",
+    "nodejs",
+    "parse",
+    "parser",
+    "typed",
+    "typescript",
+    "yargs"
+  ],
+  "mutation_score": 70,
+  "mutation_analysis": {
+    "arithmetic_ops": 79,
+    "logical_ops": 67,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 70,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T14:54:23.119506",
+  "selected_for": "mutation_testing_training_data"
+}

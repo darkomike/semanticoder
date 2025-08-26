@@ -1,0 +1,32 @@
+{
+  "name": "javascript-algorithms",
+  "full_name": "trekhleb/javascript-algorithms",
+  "description": "\ud83d\udcdd Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
+  "stars": 193006,
+  "language": "JavaScript",
+  "url": "https://github.com/trekhleb/javascript-algorithms",
+  "topics": [
+    "algorithm",
+    "algorithms",
+    "computer-science",
+    "data-structures",
+    "interview",
+    "interview-preparation",
+    "javascript",
+    "javascript-algorithms"
+  ],
+  "mutation_score": 80,
+  "mutation_analysis": {
+    "arithmetic_ops": 66,
+    "logical_ops": 4,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 80,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T11:48:42.308923",
+  "selected_for": "mutation_testing_training_data"
+}

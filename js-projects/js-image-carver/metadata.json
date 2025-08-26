@@ -1,0 +1,31 @@
+{
+  "name": "js-image-carver",
+  "full_name": "trekhleb/js-image-carver",
+  "description": "\ud83c\udf05 Content-aware image resizer and object remover based on Seam Carving algorithm",
+  "stars": 1586,
+  "language": "TypeScript",
+  "url": "https://github.com/trekhleb/js-image-carver",
+  "topics": [
+    "algorithm",
+    "algorithms",
+    "image-manipulation",
+    "image-processing",
+    "javascript",
+    "resize-images",
+    "seam-carving"
+  ],
+  "mutation_score": 80,
+  "mutation_analysis": {
+    "arithmetic_ops": 206,
+    "logical_ops": 122,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 80,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T12:36:01.863811",
+  "selected_for": "mutation_testing_training_data"
+}

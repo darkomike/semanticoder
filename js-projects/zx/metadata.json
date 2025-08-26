@@ -1,0 +1,21 @@
+{
+  "name": "zx",
+  "full_name": "google/zx",
+  "description": "A tool for writing better scripts",
+  "stars": 44438,
+  "language": "JavaScript",
+  "url": "https://github.com/google/zx",
+  "topics": [
+    "bash",
+    "child-process",
+    "cli",
+    "exec",
+    "javascript",
+    "nodejs",
+    "pipe",
+    "shell",
+    "spaw"
+  ],
+  "downloaded_at": "2025-08-10T11:57:01.656044",
+  "files_extracted": 58
+}

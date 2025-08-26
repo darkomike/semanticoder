@@ -1,0 +1,32 @@
+{
+  "name": "react-final-form",
+  "full_name": "final-form/react-final-form",
+  "description": "\ud83c\udfc1 High performance subscription-based form state management for React",
+  "stars": 7420,
+  "language": "JavaScript",
+  "url": "https://github.com/final-form/react-final-form",
+  "topics": [
+    "asynchronous",
+    "form",
+    "form-validation",
+    "forms",
+    "react",
+    "state-management",
+    "subscription",
+    "validation"
+  ],
+  "mutation_score": 70,
+  "mutation_analysis": {
+    "arithmetic_ops": 327,
+    "logical_ops": 46,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 70,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T13:53:15.885864",
+  "selected_for": "mutation_testing_training_data"
+}

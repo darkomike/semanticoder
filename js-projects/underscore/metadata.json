@@ -1,0 +1,23 @@
+{
+  "name": "underscore",
+  "full_name": "jashkenas/underscore",
+  "description": "JavaScript's utility _ belt",
+  "stars": 27384,
+  "language": "JavaScript",
+  "url": "https://github.com/jashkenas/underscore",
+  "topics": [],
+  "mutation_score": 50,
+  "mutation_analysis": {
+    "arithmetic_ops": 153,
+    "logical_ops": 20,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 50,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T14:57:49.123861",
+  "selected_for": "mutation_testing_training_data"
+}

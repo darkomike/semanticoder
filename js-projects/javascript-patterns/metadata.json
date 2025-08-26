@@ -1,0 +1,29 @@
+{
+  "name": "javascript-patterns",
+  "full_name": "nas5w/javascript-patterns",
+  "description": "A collection of javascript algorithms, patterns, and techniques",
+  "stars": 293,
+  "language": "JavaScript",
+  "url": "https://github.com/nas5w/javascript-patterns",
+  "topics": [
+    "algorithms",
+    "design-patterns",
+    "hacktoberfest",
+    "hacktoberfest2019",
+    "javascript"
+  ],
+  "mutation_score": 80,
+  "mutation_analysis": {
+    "arithmetic_ops": 100,
+    "logical_ops": 22,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 80,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T12:14:09.876020",
+  "selected_for": "mutation_testing_training_data"
+}

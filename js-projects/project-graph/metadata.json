@@ -1,0 +1,37 @@
+{
+  "name": "project-graph",
+  "full_name": "graphif/project-graph",
+  "description": "\ud83d\udd25 Draw fast, think efficiently. | A simple tool for drawing graphs.",
+  "stars": 2483,
+  "language": "TypeScript",
+  "url": "https://github.com/graphif/project-graph",
+  "topics": [
+    "canvas",
+    "canvas2d",
+    "canvasjs",
+    "cross-platform",
+    "graph-algorithms",
+    "project-graph",
+    "reactjs",
+    "reactjs-project",
+    "tailwind",
+    "tailwind-css",
+    "tauri-app",
+    "vite",
+    "vitejs"
+  ],
+  "mutation_score": 80,
+  "mutation_analysis": {
+    "arithmetic_ops": 664,
+    "logical_ops": 238,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 80,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T13:22:20.827609",
+  "selected_for": "mutation_testing_training_data"
+}

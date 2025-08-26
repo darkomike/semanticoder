@@ -1,0 +1,34 @@
+{
+  "name": "hackerrank",
+  "full_name": "gabrielgiordan/hackerrank",
+  "description": "Efficient HackerRank solutions in JavaScript (\u2b21.js)",
+  "stars": 229,
+  "language": "JavaScript",
+  "url": "https://github.com/gabrielgiordan/hackerrank",
+  "topics": [
+    "algorithm-challenges",
+    "algorithms",
+    "hackerrank",
+    "hackerrank-30dayschallange",
+    "hackerrank-algorithms-solutions",
+    "hackerrank-challenges",
+    "hackerrank-javascript",
+    "hackerrank-solutions",
+    "javascript",
+    "nodejs"
+  ],
+  "mutation_score": 80,
+  "mutation_analysis": {
+    "arithmetic_ops": 165,
+    "logical_ops": 28,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 80,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T12:23:18.325200",
+  "selected_for": "mutation_testing_training_data"
+}

@@ -17,9 +17,9 @@ import numpy as np
 from transformers import AutoTokenizer, AutoModel
 
 from .models import MultiModalEncoder, MutationGenerator, SemanticConstraintLayer
-from .inference import InferenceEngine, AsyncMutationGenerator
+from .inference import InferenceEngine
 from .data import JavaScriptParser, TypeScriptParser, MutationDataset
-from .utils import Config, Logger, Metrics, ValidationUtils
+from .utils import Logger, MetricsTracker
 from .config import ModelConfig, MutationConfig
 
 logger = logging.getLogger(__name__)
@@ -63,7 +63,7 @@ class SemantiCoder:
         self._ts_parser = None
         
         # Metrics and logging
-        self._metrics = Metrics()
+        self._metrics = MetricsTracker()
         self._logger = Logger("semanticoder")
         
         # State tracking
@@ -270,15 +270,8 @@ class SemantiCoder:
         if not self._initialized:
             self.initialize()
         
-        # Create async generator if not exists
-        if not hasattr(self, '_async_generator'):
-            self._async_generator = AsyncMutationGenerator(
-                inference_engine=self._inference_engine,
-                js_parser=self._js_parser,
-                ts_parser=self._ts_parser
-            )
-        
-        return await self._async_generator.generate_mutations(
+        # Use inference engine async methods directly
+        return await self._inference_engine.generate_mutations_async(
             source_path=source_path,
             num_mutations=num_mutations,
             mutation_config=mutation_config,

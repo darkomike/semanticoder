@@ -1,0 +1,29 @@
+{
+  "name": "standard-schema",
+  "full_name": "standard-schema/standard-schema",
+  "description": "A standard interface for TypeScript schema validation libraries",
+  "stars": 2747,
+  "language": "TypeScript",
+  "url": "https://github.com/standard-schema/standard-schema",
+  "topics": [
+    "interface",
+    "schema",
+    "standard",
+    "typescript",
+    "validation"
+  ],
+  "mutation_score": 70,
+  "mutation_analysis": {
+    "arithmetic_ops": 119,
+    "logical_ops": 2,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 70,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T14:28:36.503596",
+  "selected_for": "mutation_testing_training_data"
+}

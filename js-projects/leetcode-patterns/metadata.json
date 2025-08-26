@@ -1,0 +1,32 @@
+{
+  "name": "leetcode-patterns",
+  "full_name": "seanprashad/leetcode-patterns",
+  "description": "A pattern-based approach to learn technical interview questions",
+  "stars": 10953,
+  "language": "JavaScript",
+  "url": "https://github.com/seanprashad/leetcode-patterns",
+  "topics": [
+    "algorithms",
+    "data-structures",
+    "interview-prep",
+    "interview-questions",
+    "java",
+    "leetcode",
+    "leetcode-patterns",
+    "study-guide"
+  ],
+  "mutation_score": 80,
+  "mutation_analysis": {
+    "arithmetic_ops": 34,
+    "logical_ops": 13,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 80,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T11:49:20.119895",
+  "selected_for": "mutation_testing_training_data"
+}

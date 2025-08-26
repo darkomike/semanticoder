@@ -1,0 +1,40 @@
+{
+  "generation_timestamp": "2025-08-24",
+  "source": "js-projects directory",
+  "num_projects_processed": 30,
+  "total_samples_generated": 1434,
+  "languages_included": [
+    "javascript",
+    "typescript",
+    "react"
+  ],
+  "mutation_strategies": [
+    "variable_rename",
+    "function_rename",
+    "parameter_change",
+    "return_type_change",
+    "logic_inversion",
+    "condition_modification",
+    "loop_transformation",
+    "async_await_conversion",
+    "destructuring_change",
+    "arrow_function_conversion",
+    "class_method_modification",
+    "import_statement_change",
+    "type_annotation_change",
+    "error_handling_modification"
+  ],
+  "quality_indicators": [
+    "has_tests",
+    "has_typescript",
+    "has_documentation",
+    "popular_library",
+    "well_structured",
+    "has_types"
+  ],
+  "dataset_files": [
+    "pretraining_data.jsonl",
+    "supervised_data.jsonl",
+    "reinforcement_data.jsonl"
+  ]
+}

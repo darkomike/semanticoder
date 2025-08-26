@@ -1,0 +1,33 @@
+{
+  "name": "statoscope",
+  "full_name": "statoscope/statoscope",
+  "description": "Statoscope is a toolkit to analyze and validate webpack bundle",
+  "stars": 1527,
+  "language": "TypeScript",
+  "url": "https://github.com/statoscope/statoscope",
+  "topics": [
+    "analyzer",
+    "ci",
+    "cli",
+    "dependency-graph",
+    "hacktoberfest",
+    "validation",
+    "webpack",
+    "webpack-runtime-analyzer",
+    "webpack-stats"
+  ],
+  "mutation_score": 70,
+  "mutation_analysis": {
+    "arithmetic_ops": 125,
+    "logical_ops": 8,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 70,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T14:38:51.779070",
+  "selected_for": "mutation_testing_training_data"
+}

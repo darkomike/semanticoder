@@ -1,0 +1,16 @@
+{
+  "name": "drawio-desktop",
+  "full_name": "jgraph/drawio-desktop",
+  "description": "Official electron build of draw.io",
+  "stars": 56212,
+  "language": "JavaScript",
+  "url": "https://github.com/jgraph/drawio-desktop",
+  "topics": [
+    "diagram-editor",
+    "electron-app",
+    "graphics",
+    "javascript-applications"
+  ],
+  "downloaded_at": "2025-08-10T11:45:56.700264",
+  "files_extracted": 5
+}

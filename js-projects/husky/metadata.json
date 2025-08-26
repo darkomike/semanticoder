@@ -1,0 +1,16 @@
+{
+  "name": "husky",
+  "full_name": "typicode/husky",
+  "description": "Git hooks made easy \ud83d\udc36 woof!",
+  "stars": 33957,
+  "language": "JavaScript",
+  "url": "https://github.com/typicode/husky",
+  "topics": [
+    "commit",
+    "git",
+    "hooks",
+    "pre-commit"
+  ],
+  "downloaded_at": "2025-08-10T12:23:28.883500",
+  "files_extracted": 3
+}

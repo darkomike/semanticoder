@@ -1,0 +1,38 @@
+{
+  "name": "z",
+  "full_name": "lencx/z",
+  "description": "\u303d\ufe0f   \u6d6e\u4e4b\u9759",
+  "stars": 159,
+  "language": "TypeScript",
+  "url": "https://github.com/lencx/z",
+  "topics": [
+    "algorithms",
+    "application",
+    "awesome",
+    "blog",
+    "command",
+    "config",
+    "design",
+    "ebook",
+    "extensions",
+    "macos",
+    "online",
+    "toolset",
+    "vscode",
+    "webassembly"
+  ],
+  "mutation_score": 80,
+  "mutation_analysis": {
+    "arithmetic_ops": 156,
+    "logical_ops": 88,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 80,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T13:00:52.831204",
+  "selected_for": "mutation_testing_training_data"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "reveal.js",
+  "full_name": "hakimel/reveal.js",
+  "description": "The HTML Presentation Framework",
+  "stars": 69385,
+  "language": "JavaScript",
+  "url": "https://github.com/hakimel/reveal.js",
+  "topics": [
+    "presentations",
+    "slides",
+    "slideshow"
+  ],
+  "downloaded_at": "2025-08-10T11:36:34.440627",
+  "files_extracted": 50
+}

@@ -1,0 +1,43 @@
+{
+  "name": "express-typescript-boilerplate",
+  "full_name": "w3tecch/express-typescript-boilerplate",
+  "description": "A delightful way to building a RESTful API with NodeJs & TypeScript by @w3tecch",
+  "stars": 3374,
+  "language": "TypeScript",
+  "url": "https://github.com/w3tecch/express-typescript-boilerplate",
+  "topics": [
+    "annotations",
+    "boilerplate",
+    "database",
+    "documentation",
+    "e2e-tests",
+    "express-typescript-boilerplate",
+    "expressjs",
+    "ioc",
+    "jest",
+    "migrations",
+    "monitoring",
+    "nodejs",
+    "restful-api",
+    "seed",
+    "seeding",
+    "skeleton",
+    "starter-kit",
+    "typescript",
+    "validation"
+  ],
+  "mutation_score": 70,
+  "mutation_analysis": {
+    "arithmetic_ops": 237,
+    "logical_ops": 20,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 70,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T14:28:13.133922",
+  "selected_for": "mutation_testing_training_data"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "subscript",
+  "full_name": "dy/subscript",
+  "description": "Fast and tiny expression parser / evaluator.",
+  "stars": 129,
+  "language": "JavaScript",
+  "url": "https://github.com/dy/subscript",
+  "topics": [
+    "compute",
+    "dsl",
+    "eval",
+    "evaluator",
+    "expression-evaluator",
+    "expression-parser",
+    "jessie",
+    "jexl",
+    "jsep",
+    "justin",
+    "math",
+    "math-expression-evaluator",
+    "math-expression-parser",
+    "microlanguage",
+    "template"
+  ],
+  "mutation_score": 70,
+  "mutation_analysis": {
+    "arithmetic_ops": 71,
+    "logical_ops": 47,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 70,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T13:46:28.611086",
+  "selected_for": "mutation_testing_training_data"
+}

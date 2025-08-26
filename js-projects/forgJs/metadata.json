@@ -1,0 +1,28 @@
+{
+  "name": "forgJs",
+  "full_name": "oussamahamdaoui/forgJs",
+  "description": "ForgJs is a javascript lightweight object validator.",
+  "stars": 1660,
+  "language": "JavaScript",
+  "url": "https://github.com/oussamahamdaoui/forgJs",
+  "topics": [
+    "javascript",
+    "js",
+    "object",
+    "validation"
+  ],
+  "mutation_score": 70,
+  "mutation_analysis": {
+    "arithmetic_ops": 140,
+    "logical_ops": 41,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 70,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T13:57:36.351108",
+  "selected_for": "mutation_testing_training_data"
+}

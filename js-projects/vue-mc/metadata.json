@@ -1,0 +1,30 @@
+{
+  "name": "vue-mc",
+  "full_name": "FiguredLimited/vue-mc",
+  "description": "Models and Collections for Vue",
+  "stars": 627,
+  "language": "JavaScript",
+  "url": "https://github.com/FiguredLimited/vue-mc",
+  "topics": [
+    "collections",
+    "data-structures",
+    "models",
+    "validation",
+    "vue",
+    "vuejs"
+  ],
+  "mutation_score": 70,
+  "mutation_analysis": {
+    "arithmetic_ops": 21,
+    "logical_ops": 2,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 70,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T13:29:58.728649",
+  "selected_for": "mutation_testing_training_data"
+}

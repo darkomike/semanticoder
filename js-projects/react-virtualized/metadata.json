@@ -1,0 +1,21 @@
+{
+  "name": "react-virtualized",
+  "full_name": "bvaughn/react-virtualized",
+  "description": "React components for efficiently rendering large lists and tabular data",
+  "stars": 26898,
+  "language": "JavaScript",
+  "url": "https://github.com/bvaughn/react-virtualized",
+  "topics": [
+    "grid",
+    "list",
+    "listview",
+    "performance",
+    "react",
+    "react-components",
+    "tabular-data",
+    "virtualization",
+    "windowing"
+  ],
+  "downloaded_at": "2025-08-10T12:58:13.362473",
+  "files_extracted": 149
+}

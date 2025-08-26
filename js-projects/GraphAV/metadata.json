@@ -1,0 +1,33 @@
+{
+  "name": "GraphAV",
+  "full_name": "KarimElghamry/GraphAV",
+  "description": "A Graph Algorithms Visualizer built using React, Typescript and Styled Components.",
+  "stars": 138,
+  "language": "TypeScript",
+  "url": "https://github.com/KarimElghamry/GraphAV",
+  "topics": [
+    "algorithms",
+    "graph-algorithms",
+    "graph-algorithms-visualizer",
+    "graphs",
+    "react",
+    "styled-components",
+    "typescript",
+    "visualization",
+    "web-development"
+  ],
+  "mutation_score": 80,
+  "mutation_analysis": {
+    "arithmetic_ops": 87,
+    "logical_ops": 96,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 80,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T13:02:23.135804",
+  "selected_for": "mutation_testing_training_data"
+}

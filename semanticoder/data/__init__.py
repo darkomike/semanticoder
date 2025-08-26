@@ -642,6 +642,58 @@ class MutationDataset(Dataset):
         self.examples = []
         self._load_data()
     
+    @classmethod
+    def from_directory(cls, data_dir: str, tokenizer: Optional[AutoTokenizer] = None):
+        """
+        Create dataset from directory structure.
+        
+        Args:
+            data_dir: Directory containing training data
+            tokenizer: Optional tokenizer (will use default if None)
+            
+        Returns:
+            Dataset object with pretraining_data, supervised_data, and rl_data attributes
+        """
+        from transformers import AutoTokenizer
+        
+        data_path = Path(data_dir)
+        
+        if tokenizer is None:
+            tokenizer = AutoTokenizer.from_pretrained("microsoft/codebert-base")
+            if tokenizer.pad_token is None:
+                tokenizer.pad_token = tokenizer.eos_token
+        
+        # Load pretraining data (JavaScript files)
+        pretraining_files = []
+        pretraining_dir = data_path / "pretraining"
+        if pretraining_dir.exists():
+            pretraining_files = list(pretraining_dir.glob("*.js")) + list(pretraining_dir.glob("*.ts"))
+            pretraining_files = [str(f) for f in pretraining_files]
+        
+        # Load supervised data (mutation pairs)
+        supervised_files = []
+        supervised_dir = data_path / "supervised"
+        if supervised_dir.exists():
+            supervised_files = list(supervised_dir.glob("*.json")) + list(supervised_dir.glob("*.jsonl"))
+            supervised_files = [str(f) for f in supervised_files]
+        
+        # Load RL data (feedback data)
+        rl_files = []
+        rl_dir = data_path / "reinforcement"
+        if rl_dir.exists():
+            rl_files = list(rl_dir.glob("*.json")) + list(rl_dir.glob("*.jsonl"))
+            rl_files = [str(f) for f in rl_files]
+        
+        # Create a container object with the different data splits
+        class DatasetContainer:
+            def __init__(self):
+                self.pretraining_data = cls(pretraining_files, tokenizer) if pretraining_files else None
+                self.supervised_data = cls(supervised_files, tokenizer) if supervised_files else None
+                self.rl_data = cls(rl_files, tokenizer) if rl_files else None
+                self.validation_data = self.supervised_data  # Use supervised data for validation
+        
+        return DatasetContainer()
+    
     def _load_data(self):
         """Load and process data files."""
         for file_path in self.data_files:
@@ -693,7 +745,31 @@ class MutationDataset(Dataset):
     
     def _process_data_item(self, item: Dict[str, Any]):
         """Process a single data item."""
-        if 'source_code' in item:
+        
+        # Handle mutation pair data (original_code + mutated_code)
+        if 'original_code' in item and 'mutated_code' in item:
+            # Parse original code if not already parsed
+            if 'original_ast' not in item or item['original_ast'] is None:
+                original_parsed = self.parser.parse(item['original_code'], item.get('file_path'))
+                item['original_ast'] = original_parsed.ast_data
+                item['original_tokens'] = original_parsed.tokens
+                item['language'] = original_parsed.language
+            
+            # Parse mutated code if not already parsed
+            if 'mutated_ast' not in item or item['mutated_ast'] is None:
+                mutated_parsed = self.parser.parse(item['mutated_code'], item.get('file_path'))
+                item['mutated_ast'] = mutated_parsed.ast_data
+                item['mutated_tokens'] = mutated_parsed.tokens
+            
+            # Store as source_code for compatibility (use original code)
+            item['source_code'] = item['original_code']
+            item['ast_data'] = item['original_ast']
+            item['tokens'] = item['original_tokens']
+            
+            self.examples.append(item)
+            
+        # Handle single source code data
+        elif 'source_code' in item:
             # Parse if not already parsed
             if 'ast_data' not in item:
                 parsed = self.parser.parse(item['source_code'], item.get('file_path'))

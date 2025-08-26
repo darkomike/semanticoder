@@ -3,7 +3,7 @@
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-1.13+-orange.svg)](https://pytorch.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![CI/CD](https://github.com/semanticoder/semanticoder/workflows/CI/badge.svg)](https://github.com/semanticoder/semanticoder/actions)
+[![CI/CD](https://github.com/darkomike/semanticoder/workflows/CI/badge.svg)](https://github.com/darkomike/semanticoder/actions)
 
 A state-of-the-art machine learning framework for semantic-aware mutation testing in JavaScript/TypeScript, implementing hybrid transformer-AST architecture with reinforcement learning.
 
@@ -50,7 +50,7 @@ Input Code → AST Parser → MultiModal Encoder → Attention Layers → Mutati
 
 ```bash
 # Clone the repository
-git clone https://github.com/semanticoder/semanticoder.git
+git clone https://github.com/darkomike/semanticoder.git
 cd semanticoder
 
 # Install with pip
@@ -264,7 +264,7 @@ We welcome contributions! Please see our [Contributing Guide](CONTRIBUTING.md) f
 ### Development Setup
 
 ```bash
-git clone https://github.com/semanticoder/semanticoder.git
+git clone https://github.com/darkomike/semanticoder.git
 cd semanticoder
 pip install -e ".[dev]"
 pre-commit install
@@ -287,17 +287,17 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 @software{semanticoder2024,
   title={SemantiCoder: A Machine Learning Framework for Semantic-Aware Mutation Testing},
   author={SemantiCoder Research Team},
-  year={2024},
-  url={https://github.com/semanticoder/semanticoder}
+  year={2025},
+  url={https://github.com/darkomike/semanticoder}
 }
 ```
 
 ## Support
 
-- 📖 [Documentation](https://semanticoder.readthedocs.io/)
-- 💬 [Discussions](https://github.com/semanticoder/semanticoder/discussions)
-- 🐛 [Issues](https://github.com/semanticoder/semanticoder/issues)
-- 📧 [Email](mailto:support@semanticoder.ai)
+<!-- - 📖 [Documentation](https://semanticoder.readthedocs.io/) -->
+- 💬 [Discussions](https://github.com/darkomike/semanticoder/discussions)
+- 🐛 [Issues](https://github.com/darkomike/semanticoder/issues)
+- 📧 [Email](mailto:mdork76@gmail.com)
 
 ---
 

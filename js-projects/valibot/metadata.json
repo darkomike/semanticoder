@@ -1,0 +1,32 @@
+{
+  "name": "valibot",
+  "full_name": "fabian-hiller/valibot",
+  "description": "The modular and type safe schema library for validating structural data \ud83e\udd16",
+  "stars": 7889,
+  "language": "TypeScript",
+  "url": "https://github.com/fabian-hiller/valibot",
+  "topics": [
+    "bundle-size",
+    "modular",
+    "parsing",
+    "runtime",
+    "schema",
+    "type-safe",
+    "typescript",
+    "validation"
+  ],
+  "mutation_score": 70,
+  "mutation_analysis": {
+    "arithmetic_ops": 289,
+    "logical_ops": 2,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 70,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T14:20:30.047381",
+  "selected_for": "mutation_testing_training_data"
+}

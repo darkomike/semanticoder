@@ -7,12 +7,16 @@ This module contains comprehensive tests for all components of SemantiCoder.
 import pytest
 import torch
 import numpy as np
+import sys
 from pathlib import Path
 import tempfile
 import json
 
+# Add the tests directory to the Python path
+sys.path.insert(0, str(Path(__file__).parent))
+
 # Test fixtures and utilities
-from .fixtures import (
+from fixtures import (
     sample_javascript_code,
     sample_typescript_code,
     mock_ast_data,

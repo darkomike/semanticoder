@@ -1,0 +1,17 @@
+{
+  "name": "vuex",
+  "full_name": "vuejs/vuex",
+  "description": "\ud83d\uddc3\ufe0f Centralized State Management for Vue.js.",
+  "stars": 28440,
+  "language": "JavaScript",
+  "url": "https://github.com/vuejs/vuex",
+  "topics": [
+    "javascript",
+    "state-management",
+    "time-travel",
+    "vue",
+    "vuex"
+  ],
+  "downloaded_at": "2025-08-10T12:42:40.498856",
+  "files_extracted": 87
+}

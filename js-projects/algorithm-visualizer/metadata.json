@@ -1,0 +1,16 @@
+{
+  "name": "algorithm-visualizer",
+  "full_name": "algorithm-visualizer/algorithm-visualizer",
+  "description": ":fireworks:Interactive Online Platform that Visualizes Algorithms from Code",
+  "stars": 47616,
+  "language": "JavaScript",
+  "url": "https://github.com/algorithm-visualizer/algorithm-visualizer",
+  "topics": [
+    "algorithm",
+    "animation",
+    "data-structure",
+    "visualization"
+  ],
+  "downloaded_at": "2025-08-10T11:55:38.016601",
+  "files_extracted": 52
+}

@@ -1,0 +1,25 @@
+{
+  "name": "edex-ui",
+  "full_name": "GitSquared/edex-ui",
+  "description": "A cross-platform, customizable science fiction terminal emulator with advanced monitoring & touchscreen support.",
+  "stars": 42765,
+  "language": "JavaScript",
+  "url": "https://github.com/GitSquared/edex-ui",
+  "topics": [
+    "desktop",
+    "edex-ui",
+    "electron",
+    "linux",
+    "macos",
+    "nodejs",
+    "science-fiction",
+    "shell",
+    "terminal",
+    "touchscreen",
+    "tron",
+    "unixporn",
+    "windows"
+  ],
+  "downloaded_at": "2025-08-10T11:58:09.903351",
+  "files_extracted": 22
+}

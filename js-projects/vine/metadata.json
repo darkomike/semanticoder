@@ -1,0 +1,28 @@
+{
+  "name": "vine",
+  "full_name": "vinejs/vine",
+  "description": "VineJS is a form data validation library for Node.js",
+  "stars": 1199,
+  "language": "TypeScript",
+  "url": "https://github.com/vinejs/vine",
+  "topics": [
+    "nodejs",
+    "nodejs-validation",
+    "validation",
+    "validation-library"
+  ],
+  "mutation_score": 70,
+  "mutation_analysis": {
+    "arithmetic_ops": 143,
+    "logical_ops": 118,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 70,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T14:41:02.510490",
+  "selected_for": "mutation_testing_training_data"
+}

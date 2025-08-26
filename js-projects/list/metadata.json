@@ -1,0 +1,31 @@
+{
+  "name": "list",
+  "full_name": "funkia/list",
+  "description": "\ud83d\udc06 An immutable list with unmatched performance and a comprehensive functional API.",
+  "stars": 1655,
+  "language": "TypeScript",
+  "url": "https://github.com/funkia/list",
+  "topics": [
+    "data-structures",
+    "fantasy-land",
+    "functional-programming",
+    "immutable",
+    "immutable-lists",
+    "ramda",
+    "redux"
+  ],
+  "mutation_score": 50,
+  "mutation_analysis": {
+    "arithmetic_ops": 2341,
+    "logical_ops": 2400,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 50,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T15:01:45.778907",
+  "selected_for": "mutation_testing_training_data"
+}

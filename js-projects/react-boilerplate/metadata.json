@@ -1,0 +1,22 @@
+{
+  "name": "react-boilerplate",
+  "full_name": "react-boilerplate/react-boilerplate",
+  "description": "\ud83d\udd25 A highly scalable, offline-first foundation with the best developer experience and a focus on performance and best practices.",
+  "stars": 29536,
+  "language": "JavaScript",
+  "url": "https://github.com/react-boilerplate/react-boilerplate",
+  "topics": [
+    "i18n",
+    "immer",
+    "offline-first",
+    "react",
+    "react-boilerplate",
+    "redux",
+    "redux-saga",
+    "scaffolding",
+    "styled-components",
+    "webpack4"
+  ],
+  "downloaded_at": "2025-08-10T12:39:37.315148",
+  "files_extracted": 218
+}

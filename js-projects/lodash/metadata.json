@@ -1,0 +1,28 @@
+{
+  "name": "lodash",
+  "full_name": "lodash/lodash",
+  "description": "A modern JavaScript utility library delivering modularity, performance, & extras.",
+  "stars": 60840,
+  "language": "JavaScript",
+  "url": "https://github.com/lodash/lodash",
+  "topics": [
+    "javascript",
+    "lodash",
+    "modules",
+    "utilities"
+  ],
+  "mutation_score": 50,
+  "mutation_analysis": {
+    "arithmetic_ops": 18731,
+    "logical_ops": 2134,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 50,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T14:54:35.801286",
+  "selected_for": "mutation_testing_training_data"
+}

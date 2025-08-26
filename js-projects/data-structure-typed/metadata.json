@@ -1,0 +1,39 @@
+{
+  "name": "data-structure-typed",
+  "full_name": "zrwusa/data-structure-typed",
+  "description": "Javascript Data Structure & TypeScript Data Structure. Heap, Binary Tree, Red Black Tree, Linked List, Deque, Trie, HashMap, Directed Graph, Undirected Graph, Binary Search Tree, AVL Tree, Priority Queue, Graph, Queue, Tree Multiset, Singly Linked List, Doubly Linked List, Max Heap, Max Priority Queue, Min Heap, Min Priority Queue, Stack.",
+  "stars": 180,
+  "language": "TypeScript",
+  "url": "https://github.com/zrwusa/data-structure-typed",
+  "topics": [
+    "avl-tree",
+    "binary-search-tree",
+    "binary-tree",
+    "data-structures",
+    "deapth-first-search",
+    "deque",
+    "dequeue",
+    "dijkstra-algorithm",
+    "directed-graph",
+    "floyd-warshall-algorithm",
+    "graph",
+    "heap",
+    "javascript-data-structures",
+    "linked-list",
+    "red-black-tree"
+  ],
+  "mutation_score": 80,
+  "mutation_analysis": {
+    "arithmetic_ops": 681,
+    "logical_ops": 20,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 80,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T13:15:53.864339",
+  "selected_for": "mutation_testing_training_data"
+}

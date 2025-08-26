@@ -9,16 +9,20 @@ This module contains all neural network components including:
 """
 
 from .encoder import MultiModalEncoder
+from .fixed_encoder import FixedMultiModalEncoder
 from .constraint import SemanticConstraintLayer
 from .generator import MutationGenerator
+from .simplified_generator import SimplifiedMutationGenerator
 from .attention import HierarchicalAttention, LocalAttention, StructuralAttention
 from .embeddings import ASTEmbedding, TypeEmbedding, PositionalEmbedding
 from .fusion import MultiModalFusion, AttentionFusion, GatedFusion
 
 __all__ = [
     "MultiModalEncoder",
+    "FixedMultiModalEncoder",
     "SemanticConstraintLayer", 
     "MutationGenerator",
+    "SimplifiedMutationGenerator",
     "HierarchicalAttention",
     "LocalAttention",
     "StructuralAttention",

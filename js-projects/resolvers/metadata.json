@@ -1,0 +1,42 @@
+{
+  "name": "resolvers",
+  "full_name": "react-hook-form/resolvers",
+  "description": "\ud83d\udccb Validation resolvers: Yup, Zod, Superstruct, Joi, Vest, Class Validator, io-ts, Nope, computed-types, typanion, Ajv, TypeBox, ArkType, Valibot, effect-ts, VineJS and Standard Schema",
+  "stars": 2067,
+  "language": "TypeScript",
+  "url": "https://github.com/react-hook-form/resolvers",
+  "topics": [
+    "ajv",
+    "class-validator",
+    "computed-types",
+    "form",
+    "form-validation",
+    "hacktoberfest",
+    "hooks",
+    "io-ts",
+    "joi",
+    "jsonschema",
+    "resolvers",
+    "schema-validation",
+    "superstruct",
+    "typebox",
+    "typescript",
+    "validation",
+    "yup",
+    "zod"
+  ],
+  "mutation_score": 70,
+  "mutation_analysis": {
+    "arithmetic_ops": 173,
+    "logical_ops": 101,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 70,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T14:36:44.019574",
+  "selected_for": "mutation_testing_training_data"
+}

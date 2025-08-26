@@ -1,0 +1,30 @@
+{
+  "name": "express-validator",
+  "full_name": "express-validator/express-validator",
+  "description": "An express.js middleware for validator.js.",
+  "stars": 6229,
+  "language": "TypeScript",
+  "url": "https://github.com/express-validator/express-validator",
+  "topics": [
+    "express",
+    "expressjs",
+    "javascript",
+    "nodejs",
+    "validation",
+    "validator"
+  ],
+  "mutation_score": 70,
+  "mutation_analysis": {
+    "arithmetic_ops": 439,
+    "logical_ops": 49,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 70,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T14:22:29.066836",
+  "selected_for": "mutation_testing_training_data"
+}

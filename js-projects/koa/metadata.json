@@ -1,0 +1,13 @@
+{
+  "name": "koa",
+  "full_name": "koajs/koa",
+  "description": "Expressive middleware for node.js using ES2017 async functions",
+  "stars": 35585,
+  "language": "JavaScript",
+  "url": "https://github.com/koajs/koa",
+  "topics": [
+    "koa"
+  ],
+  "downloaded_at": "2025-08-10T12:11:18.358744",
+  "files_extracted": 74
+}

@@ -1,0 +1,28 @@
+{
+  "name": "js-problems",
+  "full_name": "mbelsky/js-problems",
+  "description": "\ud83d\udcda \u0420\u0443\u0441\u0441\u043a\u043e\u044f\u0437\u044b\u0447\u043d\u044b\u0439 \u0441\u0431\u043e\u0440\u043d\u0438\u043a \u0437\u0430\u0434\u0430\u0447 \u0441 \u0430\u0432\u0442\u043e\u043c\u0430\u0442\u0438\u0447\u0435\u0441\u043a\u043e\u0439 \u0441\u0438\u0441\u0442\u0435\u043c\u043e\u0439 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0438 JavaScript \u0440\u0435\u0448\u0435\u043d\u0438\u0439",
+  "stars": 241,
+  "language": "JavaScript",
+  "url": "https://github.com/mbelsky/js-problems",
+  "topics": [
+    "algorithms",
+    "coding",
+    "hacktoberfest",
+    "javascript"
+  ],
+  "mutation_score": 80,
+  "mutation_analysis": {
+    "arithmetic_ops": 385,
+    "logical_ops": 13,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 80,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T12:21:35.426336",
+  "selected_for": "mutation_testing_training_data"
+}

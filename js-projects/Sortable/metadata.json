@@ -1,0 +1,22 @@
+{
+  "name": "Sortable",
+  "full_name": "SortableJS/Sortable",
+  "description": "Reorderable drag-and-drop lists for modern browsers and touch devices. No jQuery or framework required.",
+  "stars": 30629,
+  "language": "JavaScript",
+  "url": "https://github.com/SortableJS/Sortable",
+  "topics": [
+    "drag",
+    "drag-and-drop",
+    "drag-drop",
+    "draggable",
+    "droppable",
+    "reordering",
+    "sort",
+    "sortable",
+    "touch",
+    "ui"
+  ],
+  "downloaded_at": "2025-08-10T12:29:07.093144",
+  "files_extracted": 31
+}

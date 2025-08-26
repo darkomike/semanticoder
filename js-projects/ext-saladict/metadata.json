@@ -1,0 +1,36 @@
+{
+  "name": "ext-saladict",
+  "full_name": "crimx/ext-saladict",
+  "description": "\ud83e\udd57 All-in-one professional pop-up dictionary and page translator which supports multiple search modes, page translations, new word notebook and PDF selection searching.",
+  "stars": 12773,
+  "language": "TypeScript",
+  "url": "https://github.com/crimx/ext-saladict",
+  "topics": [
+    "chrome",
+    "chrome-extension",
+    "dictionaries",
+    "extension",
+    "firefox",
+    "firefox-addon",
+    "firefox-extension",
+    "react",
+    "rxjs",
+    "saladict",
+    "typescript",
+    "webextension"
+  ],
+  "mutation_score": 50,
+  "mutation_analysis": {
+    "arithmetic_ops": 360,
+    "logical_ops": 58,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 50,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T15:21:21.549411",
+  "selected_for": "mutation_testing_training_data"
+}

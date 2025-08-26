@@ -1,0 +1,29 @@
+{
+  "name": "angular-validation",
+  "full_name": "hueitan/angular-validation",
+  "description": "[INACTIVE] Client Side Validation for AngularJS 1. (You should use version > 2 :boom:)",
+  "stars": 702,
+  "language": "JavaScript",
+  "url": "https://github.com/hueitan/angular-validation",
+  "topics": [
+    "angular",
+    "angularjs",
+    "javascript",
+    "validation",
+    "validations"
+  ],
+  "mutation_score": 70,
+  "mutation_analysis": {
+    "arithmetic_ops": 363,
+    "logical_ops": 8,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 70,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T14:03:41.057007",
+  "selected_for": "mutation_testing_training_data"
+}

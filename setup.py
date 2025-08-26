@@ -17,7 +17,7 @@ setup(
     description="A machine learning framework for semantic-aware mutation testing in JavaScript/TypeScript",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/semanticoder/semanticoder",
+    url="https://github.com/darkomike/semanticoder",
     packages=find_packages(),
     classifiers=[
         "Development Status :: 4 - Beta",

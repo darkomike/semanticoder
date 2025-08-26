@@ -1,0 +1,40 @@
+{
+  "name": "DSA-Java",
+  "full_name": "Utkarsh1504/DSA-Java",
+  "description": "This repository contains all the concepts related to data structures and algorithms to get started. It also consists of a lot of problem-solving techniques that will help you in solving the questions of the coding rounds.",
+  "stars": 155,
+  "language": "JavaScript",
+  "url": "https://github.com/Utkarsh1504/DSA-Java",
+  "topics": [
+    "algorithms",
+    "begginer-friendly",
+    "coding-challenge",
+    "competitiveprogramming",
+    "data-structures",
+    "dsa",
+    "first-time",
+    "good-first-issue",
+    "hacktoberfest",
+    "hacktoberfest-accepted",
+    "hacktoberfest-starter",
+    "hacktoberfest2023",
+    "interview-preparation",
+    "java",
+    "programming",
+    "programming-language"
+  ],
+  "mutation_score": 80,
+  "mutation_analysis": {
+    "arithmetic_ops": 272,
+    "logical_ops": 250,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 80,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T12:31:54.115153",
+  "selected_for": "mutation_testing_training_data"
+}

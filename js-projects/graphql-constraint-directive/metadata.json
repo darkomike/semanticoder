@@ -1,0 +1,30 @@
+{
+  "name": "graphql-constraint-directive",
+  "full_name": "confuser/graphql-constraint-directive",
+  "description": "Validate GraphQL fields",
+  "stars": 573,
+  "language": "JavaScript",
+  "url": "https://github.com/confuser/graphql-constraint-directive",
+  "topics": [
+    "constraint",
+    "directive",
+    "graphql",
+    "nodejs",
+    "validation",
+    "validator"
+  ],
+  "mutation_score": 70,
+  "mutation_analysis": {
+    "arithmetic_ops": 70,
+    "logical_ops": 30,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 70,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T14:05:13.572334",
+  "selected_for": "mutation_testing_training_data"
+}

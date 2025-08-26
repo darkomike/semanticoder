@@ -1,0 +1,39 @@
+{
+  "name": "vee-validate",
+  "full_name": "logaretm/vee-validate",
+  "description": "\u2705  Painless Vue forms",
+  "stars": 11104,
+  "language": "TypeScript",
+  "url": "https://github.com/logaretm/vee-validate",
+  "topics": [
+    "form",
+    "form-validation",
+    "forms",
+    "hacktoberfest",
+    "validate",
+    "validation",
+    "validation-library",
+    "validations",
+    "validator",
+    "vee-validate",
+    "vue",
+    "vue2",
+    "vue3",
+    "vue3-composition-api",
+    "vuejs"
+  ],
+  "mutation_score": 70,
+  "mutation_analysis": {
+    "arithmetic_ops": 210,
+    "logical_ops": 57,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 70,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T14:18:36.406698",
+  "selected_for": "mutation_testing_training_data"
+}

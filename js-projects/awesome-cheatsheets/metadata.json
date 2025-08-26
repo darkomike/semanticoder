@@ -1,0 +1,32 @@
+{
+  "name": "awesome-cheatsheets",
+  "full_name": "LeCoupa/awesome-cheatsheets",
+  "description": "\ud83d\udc69\u200d\ud83d\udcbb\ud83d\udc68\u200d\ud83d\udcbb Awesome cheatsheets for popular programming languages, frameworks and development tools. They include everything you should know in one single file.",
+  "stars": 43271,
+  "language": "JavaScript",
+  "url": "https://github.com/LeCoupa/awesome-cheatsheets",
+  "topics": [
+    "backend",
+    "bash",
+    "cheatsheet",
+    "cheatsheets",
+    "database",
+    "django",
+    "docker",
+    "feathersjs",
+    "frontend",
+    "javascript",
+    "kubernetes",
+    "language",
+    "nodejs",
+    "php",
+    "programming-language",
+    "redis",
+    "sailsjs",
+    "vim",
+    "vuejs",
+    "xcode"
+  ],
+  "downloaded_at": "2025-08-10T11:57:31.101573",
+  "files_extracted": 15
+}

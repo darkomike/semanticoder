@@ -1,0 +1,39 @@
+{
+  "name": "oni",
+  "full_name": "onivim/oni",
+  "description": "Oni: Modern Modal Editing - powered by Neovim",
+  "stars": 11302,
+  "language": "TypeScript",
+  "url": "https://github.com/onivim/oni",
+  "topics": [
+    "editing",
+    "editor",
+    "gui",
+    "ide",
+    "javascript",
+    "neovim",
+    "neovim-guis",
+    "oni",
+    "react",
+    "redux",
+    "rxjs",
+    "text-editor",
+    "typescript",
+    "ui",
+    "vim"
+  ],
+  "mutation_score": 50,
+  "mutation_analysis": {
+    "arithmetic_ops": 200,
+    "logical_ops": 52,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 50,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T15:26:32.028553",
+  "selected_for": "mutation_testing_training_data"
+}

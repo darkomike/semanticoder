@@ -1,0 +1,104 @@
+{
+  "generation_date": "2025-08-19T17:53:28.862267",
+  "total_repos_found": 2121,
+  "total_repos_downloaded": 200,
+  "total_files_downloaded": 7161,
+  "total_size_mb": 128.41,
+  "optimization_target": "mutation_testing_training_data",
+  "search_queries_used": 77,
+  "quality_filters": {
+    "min_stars": 10,
+    "min_js_files": 5,
+    "max_js_files": 300,
+    "min_mutation_score": 50,
+    "excluded_patterns": [
+      "e2e",
+      ".next",
+      "vendor",
+      "lib",
+      "fixtures",
+      "build",
+      "dist",
+      "third_party",
+      "__tests__",
+      "__spec__",
+      "demo",
+      "bundle",
+      "assets",
+      "docs",
+      ".git",
+      "examples",
+      "mock",
+      "static",
+      ".nuxt",
+      ".d.ts",
+      "test",
+      "webpack",
+      "min.js",
+      "spec",
+      "tests",
+      "node_modules",
+      "coverage",
+      "doc",
+      "public",
+      "libs"
+    ],
+    "target_extensions": [
+      ".ts",
+      ".js",
+      ".mts",
+      ".tsx",
+      ".jsx",
+      ".cts",
+      ".cjs",
+      ".mjs"
+    ]
+  },
+  "mutation_analysis": {
+    "patterns_targeted": [
+      "arithmetic_operations",
+      "logical_operations",
+      "conditional_statements",
+      "loop_constructs",
+      "function_calls",
+      "assignment_operators"
+    ],
+    "scoring_factors": [
+      "code_complexity",
+      "operator_density",
+      "control_flow_diversity",
+      "star_quality_bonus",
+      "topic_relevance_bonus"
+    ]
+  },
+  "errors": [],
+  "search_queries": [
+    "language:javascript topic:math stars:>100 size:<80000",
+    "language:typescript topic:mathematics stars:>50 size:<60000",
+    "language:javascript topic:calculator stars:>30 size:<50000",
+    "language:typescript topic:calculation stars:>20 size:<40000",
+    "language:javascript topic:algorithms stars:>200 size:<60000",
+    "language:typescript topic:algorithms stars:>100 size:<50000",
+    "language:javascript topic:validation stars:>100 size:<60000",
+    "language:typescript topic:validation stars:>50 size:<50000",
+    "language:javascript joi stars:>200 size:<60000",
+    "language:javascript yup stars:>200 size:<60000"
+  ],
+  "configuration": {
+    "max_projects": 200,
+    "max_file_size_mb": 25,
+    "max_repo_size_mb": 300,
+    "min_stars": 10,
+    "js_extensions": [
+      ".ts",
+      ".js",
+      ".mts",
+      ".tsx",
+      ".jsx",
+      ".cts",
+      ".cjs",
+      ".mjs"
+    ],
+    "github_token_used": true
+  }
+}

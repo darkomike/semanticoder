@@ -18,13 +18,17 @@ import time
 # Add parent directory to path for imports
 sys.path.insert(0, str(Path(__file__).parent.parent))
 
-from semanticoder import SemantiCoder, get_version
-from semanticoder.config import (
+def get_version():
+    """Get SemantiCoder version."""
+    return "1.0.0"
+
+from .core import SemantiCoder
+from .config import (
     ModelConfig, TrainingConfig, MutationConfig, CIConfig,
     load_config, save_config
 )
 from semanticoder.training import TrainingPipeline
-from semanticoder.utils import Logger, setup_logging
+from semanticoder.utils import Logger
 from semanticoder.data import MutationDataset
 from semanticoder.evaluation import MutationEvaluator
 
@@ -47,7 +51,7 @@ def cli(ctx, config, verbose, quiet, log_file):
     else:
         log_level = "INFO"
     
-    logger = setup_logging(level=log_level, log_file=log_file)
+    logger = Logger(__name__, level=log_level)
     
     # Load configuration
     if config:

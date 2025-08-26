@@ -1,0 +1,37 @@
+{
+  "name": "react-native-bignumber",
+  "full_name": "margelo/react-native-bignumber",
+  "description": "\ud83d\udd22 The fastest Big Number library for React Native",
+  "stars": 364,
+  "language": "JavaScript",
+  "url": "https://github.com/margelo/react-native-bignumber",
+  "topics": [
+    "app",
+    "big",
+    "bignumber",
+    "crypto",
+    "cryptography",
+    "jsi",
+    "library",
+    "math",
+    "native",
+    "number",
+    "react",
+    "react-native",
+    "wallet"
+  ],
+  "mutation_score": 70,
+  "mutation_analysis": {
+    "arithmetic_ops": 160,
+    "logical_ops": 162,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 70,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T13:39:43.635941",
+  "selected_for": "mutation_testing_training_data"
+}

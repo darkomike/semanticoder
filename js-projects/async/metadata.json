@@ -1,0 +1,15 @@
+{
+  "name": "async",
+  "full_name": "caolan/async",
+  "description": "Async utilities for node and the browser",
+  "stars": 28227,
+  "language": "JavaScript",
+  "url": "https://github.com/caolan/async",
+  "topics": [
+    "async",
+    "callbacks",
+    "javascript"
+  ],
+  "downloaded_at": "2025-08-10T12:43:39.125553",
+  "files_extracted": 74
+}

@@ -1,0 +1,31 @@
+{
+  "name": "algo",
+  "full_name": "peferron/algo",
+  "description": "Algorithms and data structures implemented in Go, JS, TypeScript, Rust, and Swift.",
+  "stars": 177,
+  "language": "TypeScript",
+  "url": "https://github.com/peferron/algo",
+  "topics": [
+    "algorithms",
+    "data-structures",
+    "go",
+    "javascript",
+    "rust",
+    "swift",
+    "typescript"
+  ],
+  "mutation_score": 80,
+  "mutation_analysis": {
+    "arithmetic_ops": 59,
+    "logical_ops": 60,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 80,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T12:56:28.796599",
+  "selected_for": "mutation_testing_training_data"
+}

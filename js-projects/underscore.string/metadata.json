@@ -1,0 +1,27 @@
+{
+  "name": "underscore.string",
+  "full_name": "esamattis/underscore.string",
+  "description": "String manipulation helpers for javascript",
+  "stars": 3370,
+  "language": "JavaScript",
+  "url": "https://github.com/esamattis/underscore.string",
+  "topics": [
+    "javascript",
+    "string",
+    "utility"
+  ],
+  "mutation_score": 70,
+  "mutation_analysis": {
+    "arithmetic_ops": 6,
+    "logical_ops": 4,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 70,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T13:29:30.778235",
+  "selected_for": "mutation_testing_training_data"
+}

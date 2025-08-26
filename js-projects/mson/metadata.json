@@ -1,0 +1,32 @@
+{
+  "name": "mson",
+  "full_name": "redgeoff/mson",
+  "description": "\ud83c\udfd7\ufe0fMSON Lang: Generate an app from JSON",
+  "stars": 474,
+  "language": "JavaScript",
+  "url": "https://github.com/redgeoff/mson",
+  "topics": [
+    "app-generator",
+    "javascript",
+    "json",
+    "material-ui",
+    "mson",
+    "programming-language",
+    "react",
+    "validation"
+  ],
+  "mutation_score": 70,
+  "mutation_analysis": {
+    "arithmetic_ops": 153,
+    "logical_ops": 28,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 70,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T14:08:49.322987",
+  "selected_for": "mutation_testing_training_data"
+}

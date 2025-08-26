@@ -1,0 +1,31 @@
+{
+  "name": "anything-llm",
+  "full_name": "Mintplex-Labs/anything-llm",
+  "description": "The all-in-one Desktop & Docker AI application with built-in RAG, AI agents, No-code agent builder, MCP compatibility,  and more.",
+  "stars": 47647,
+  "language": "JavaScript",
+  "url": "https://github.com/Mintplex-Labs/anything-llm",
+  "topics": [
+    "ai-agents",
+    "custom-ai-agents",
+    "deepseek",
+    "kimi",
+    "llama3",
+    "llm",
+    "lmstudio",
+    "local-llm",
+    "localai",
+    "mcp",
+    "mcp-servers",
+    "moonshot",
+    "multimodal",
+    "no-code",
+    "ollama",
+    "qwen3",
+    "rag",
+    "vector-database",
+    "web-scraping"
+  ],
+  "downloaded_at": "2025-08-10T11:54:15.285159",
+  "files_extracted": 738
+}

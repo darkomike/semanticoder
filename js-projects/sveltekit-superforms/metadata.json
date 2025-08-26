@@ -1,0 +1,36 @@
+{
+  "name": "sveltekit-superforms",
+  "full_name": "ciscoheat/sveltekit-superforms",
+  "description": "Making SvelteKit forms a pleasure to use!",
+  "stars": 2584,
+  "language": "TypeScript",
+  "url": "https://github.com/ciscoheat/sveltekit-superforms",
+  "topics": [
+    "arktype",
+    "form-validation",
+    "forms",
+    "joi",
+    "svelte",
+    "sveltekit",
+    "typebox",
+    "valibot",
+    "validation",
+    "validation-library",
+    "yup",
+    "zod"
+  ],
+  "mutation_score": 70,
+  "mutation_analysis": {
+    "arithmetic_ops": 46,
+    "logical_ops": 9,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 70,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T14:33:04.596915",
+  "selected_for": "mutation_testing_training_data"
+}

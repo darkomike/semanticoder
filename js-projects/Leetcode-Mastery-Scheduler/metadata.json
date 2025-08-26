@@ -1,0 +1,30 @@
+{
+  "name": "Leetcode-Mastery-Scheduler",
+  "full_name": "xiaohajiayou/Leetcode-Mastery-Scheduler",
+  "description": "\u901a\u8fc7Anki Fsrs\u7b97\u6cd5\u901f\u6210\u529b\u6263\uff1a\u81ea\u52a8\u63a8\u8350\u9898\u76ee\uff0c\u6bcf\u65e5\u590d\u4e60\uff08\u652f\u6301\u5bfc\u5165\u5916\u90e8\u9898\u76ee\uff1a\u624b\u6495\u3001\u6d1b\u8c37\u3001codeforce\u3001\u725b\u5ba2\u3001\u4e00\u9898\u591a\u89e3\uff09\u3002Master LeetCode via Anki Fsrs\uff1aauto-recommend problems, review daily.",
+  "stars": 439,
+  "language": "JavaScript",
+  "url": "https://github.com/xiaohajiayou/Leetcode-Mastery-Scheduler",
+  "topics": [
+    "algorithms",
+    "anki",
+    "codeforces-solutions",
+    "leetcode",
+    "leetcode-practice",
+    "sde-project"
+  ],
+  "mutation_score": 80,
+  "mutation_analysis": {
+    "arithmetic_ops": 157,
+    "logical_ops": 81,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 80,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T12:07:30.341098",
+  "selected_for": "mutation_testing_training_data"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "form-backend-validation",
+  "full_name": "spatie/form-backend-validation",
+  "description": "An easy way to validate forms using back end logic",
+  "stars": 784,
+  "language": "JavaScript",
+  "url": "https://github.com/spatie/form-backend-validation",
+  "topics": [
+    "form",
+    "javascript",
+    "validation",
+    "vue"
+  ],
+  "mutation_score": 70,
+  "mutation_analysis": {
+    "arithmetic_ops": 196,
+    "logical_ops": 38,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 70,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T14:01:31.552500",
+  "selected_for": "mutation_testing_training_data"
+}

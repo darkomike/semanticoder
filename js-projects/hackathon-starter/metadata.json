@@ -1,0 +1,18 @@
+{
+  "name": "hackathon-starter",
+  "full_name": "sahat/hackathon-starter",
+  "description": "A boilerplate for Node.js web applications",
+  "stars": 35049,
+  "language": "JavaScript",
+  "url": "https://github.com/sahat/hackathon-starter",
+  "topics": [
+    "boilerplate",
+    "hackathon",
+    "hacktoberfest",
+    "nodejs",
+    "oauth2",
+    "starter-kit"
+  ],
+  "downloaded_at": "2025-08-10T12:13:33.596336",
+  "files_extracted": 18
+}

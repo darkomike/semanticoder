@@ -31,7 +31,7 @@ except ImportError:
 
 from ..config import TrainingConfig, ModelConfig
 from ..data import MutationDataset, create_mutation_dataloader
-from ..models import MultiModalEncoder, MutationGenerator
+from ..models import MultiModalEncoder, FixedMultiModalEncoder, MutationGenerator, SimplifiedMutationGenerator
 from ..utils import Logger, MetricsTracker
 
 
@@ -122,8 +122,10 @@ class TrainingPipeline:
         
         # Initialize model
         base_model = AutoModel.from_pretrained(self.model_config.model_name)
-        encoder = MultiModalEncoder(base_model, self.model_config)
-        self.model = MutationGenerator(encoder, self.model_config)
+        # Use FixedMultiModalEncoder instead of MultiModalEncoder to avoid NaN issues
+        encoder = FixedMultiModalEncoder(base_model, self.model_config)
+        # Use SimplifiedMutationGenerator for stability
+        self.model = SimplifiedMutationGenerator(encoder, self.model_config)
         self.model.to(self.device)
         
         # Setup optimizer
@@ -135,12 +137,12 @@ class TrainingPipeline:
         )
         
         # Setup scheduler
-        if self.training_config.lr_scheduler_type == "cosine":
+        if self.training_config.lr_scheduler == "cosine":
             self.scheduler = CosineAnnealingLR(
                 self.optimizer,
-                T_max=self.training_config.num_epochs
+                T_max=self.training_config.num_train_epochs
             )
-        elif self.training_config.lr_scheduler_type == "linear":
+        elif self.training_config.lr_scheduler == "linear":
             # Will be set after knowing total steps
             self.scheduler = None
         
@@ -164,8 +166,8 @@ class TrainingPipeline:
             self.setup()
         
         # Set up linear scheduler if needed
-        if self.training_config.lr_scheduler_type == "linear":
-            total_steps = len(train_dataloader) * self.training_config.num_epochs
+        if self.training_config.lr_scheduler == "linear":
+            total_steps = len(train_dataloader) * self.training_config.num_train_epochs
             self.scheduler = get_linear_schedule_with_warmup(
                 self.optimizer,
                 num_warmup_steps=self.training_config.warmup_steps,
@@ -174,7 +176,7 @@ class TrainingPipeline:
         
         self.state.is_training = True
         
-        for epoch in range(self.training_config.num_epochs):
+        for epoch in range(self.training_config.num_train_epochs):
             self.state.epoch = epoch
             
             # Training phase
@@ -225,7 +227,7 @@ class TrainingPipeline:
         self.state.is_training = True
         self.state.best_loss = float('inf')  # Reset for fine-tuning
         
-        for epoch in range(self.training_config.num_epochs // 2):  # Fewer epochs for fine-tuning
+        for epoch in range(self.training_config.num_train_epochs // 2):  # Fewer epochs for fine-tuning
             self.state.epoch = epoch
             
             # Training phase
@@ -269,6 +271,10 @@ class TrainingPipeline:
             # Forward pass
             if phase == "pretraining":
                 loss, logits = self._compute_pretraining_loss(batch)
+            elif phase == "supervised":
+                loss, logits = self._compute_supervised_loss(batch)
+            elif phase == "rl":
+                loss, logits = self._compute_rl_loss(batch)
             else:
                 loss, logits = self._compute_supervised_loss(batch)
             
@@ -287,7 +293,7 @@ class TrainingPipeline:
                 self.optimizer.step()
                 self.optimizer.zero_grad()
                 
-                if self.scheduler and self.training_config.lr_scheduler_type == "linear":
+                if self.scheduler and self.training_config.lr_scheduler == "linear":
                     self.scheduler.step()
             
             # Update metrics
@@ -404,9 +410,9 @@ class TrainingPipeline:
         outputs = self.model(
             input_ids=input_ids,
             attention_mask=attention_mask,
-            ast_input_ids=batch.get('ast_input_ids'),
-            ast_attention_mask=batch.get('ast_attention_mask'),
-            num_mutations=1
+            ast_nodes=batch.get('ast_input_ids'),  # Map ast_input_ids to ast_nodes
+            type_ids=batch.get('type_ids'),
+            mode="pretraining"
         )
         
         # Compute MLM loss
@@ -436,9 +442,9 @@ class TrainingPipeline:
         outputs = self.model(
             input_ids=batch['source_input_ids'],
             attention_mask=batch['source_attention_mask'],
-            ast_input_ids=batch.get('ast_input_ids'),
-            ast_attention_mask=batch.get('ast_attention_mask'),
-            num_mutations=3
+            ast_nodes=batch.get('ast_input_ids'),  # Map ast_input_ids to ast_nodes
+            type_ids=batch.get('type_ids'),
+            mode="supervised"
         )
         
         # Compute mutation quality loss
@@ -449,6 +455,30 @@ class TrainingPipeline:
             return loss, None
         else:
             # Fallback loss
+            return torch.tensor(0.0, device=self.device), None
+    
+    def _compute_rl_loss(self, batch: Dict[str, torch.Tensor]) -> Tuple[torch.Tensor, Optional[torch.Tensor]]:
+        """Compute reinforcement learning loss."""
+        outputs = self.model(
+            input_ids=batch['source_input_ids'],
+            attention_mask=batch['source_attention_mask'],
+            ast_nodes=batch.get('ast_input_ids'),
+            type_ids=batch.get('type_ids'),
+            mode="rl"
+        )
+        
+        if 'confidence_scores' in outputs:
+            # Simple policy gradient loss
+            confidence_scores = outputs['confidence_scores']
+            # Create dummy rewards (in practice, these come from test execution)
+            batch_size = confidence_scores.size(0)
+            rewards = torch.rand(batch_size, 1, device=self.device)
+            
+            # REINFORCE loss: -log_prob * reward
+            log_probs = torch.log(confidence_scores + 1e-8)
+            loss = -(log_probs * rewards).mean()
+            return loss, confidence_scores
+        else:
             return torch.tensor(0.0, device=self.device), None
     
     def _log_epoch_metrics(
@@ -475,7 +505,8 @@ class TrainingPipeline:
             })
         
         # Track metrics
-        self.metrics_tracker.log_metrics(metrics_dict)
+        for metric_name, metric_value in metrics_dict.items():
+            self.metrics_tracker.record(metric_name, metric_value)
         self.training_history.append(metrics_dict)
         
         # Log to console
@@ -578,6 +609,123 @@ class TrainingPipeline:
             self.tokenizer.save_pretrained(model_dir / "tokenizer")
         
         # Save configurations
+        with open(model_dir / "model_config.json", 'w') as f:
+            json.dump(self.model_config.to_dict(), f, indent=2)
+        
+        with open(model_dir / "training_config.json", 'w') as f:
+            json.dump(asdict(self.training_config), f, indent=2)
+        
+        logger.info(f"Final model saved to {model_dir}")
+
+    def save_model(self, model_path: Path):
+        """Save model to specified path."""
+        self.save_final_model(str(model_path.name))
+    
+    def pretrain(self, dataset):
+        """Run pretraining stage."""
+        if dataset is None:
+            logger.warning("No pretraining data provided, skipping pretraining")
+            return
+        
+        dataloader = DataLoader(
+            dataset,
+            batch_size=self.training_config.pretrain_batch_size,
+            shuffle=True,
+            num_workers=0,  # Set to 0 to avoid multiprocessing issues
+            pin_memory=torch.cuda.is_available()
+        )
+        
+        self.run_pretraining(dataloader)
+    
+    def supervised_finetune(self, dataset):
+        """Run supervised fine-tuning stage."""
+        if dataset is None:
+            logger.warning("No supervised data provided, skipping supervised fine-tuning")
+            return
+        
+        dataloader = DataLoader(
+            dataset,
+            batch_size=self.training_config.supervised_batch_size,
+            shuffle=True,
+            num_workers=0,
+            pin_memory=torch.cuda.is_available()
+        )
+        
+        self.run_supervised_finetuning(dataloader)
+    
+    def rl_finetune(self, dataset):
+        """Run reinforcement learning fine-tuning stage."""
+        if dataset is None or len(dataset) == 0:
+            logger.warning("No RL data provided, skipping RL fine-tuning")
+            return
+        
+        logger.info("Starting RL fine-tuning phase...")
+        
+        # Create dataloader
+        try:
+            dataloader = create_mutation_dataloader(
+                data_files=dataset,  # Assuming dataset is a list of files
+                tokenizer=self.tokenizer,
+                batch_size=self.training_config.rl_batch_size,
+                max_length=self.model_config.max_length,
+                shuffle=True,
+                num_workers=self.training_config.dataloader_num_workers
+            )
+            
+            # Check if dataloader has any data
+            if len(dataloader) == 0:
+                logger.warning("RL dataloader is empty, skipping RL fine-tuning")
+                return
+                
+        except Exception as e:
+            logger.warning(f"Failed to create RL dataloader: {e}, skipping RL fine-tuning")
+            return
+        
+        # Lower learning rate for RL
+        for param_group in self.optimizer.param_groups:
+            param_group['lr'] = self.training_config.rl_learning_rate
+        
+        self.state.is_training = True
+        
+        for epoch in range(self.training_config.rl_epochs):
+            self.state.epoch = epoch
+            
+            # Training phase
+            train_metrics = self._train_epoch(dataloader, phase="rl")
+            
+            # Log metrics
+            self._log_epoch_metrics(train_metrics, None, "rl")
+            
+            # Save checkpoint
+            if (epoch + 1) % self.training_config.save_steps == 0:
+                self._save_checkpoint(f"rl_epoch_{epoch + 1}")
+        
+        logger.info("RL fine-tuning completed")
+    
+    def validate(self, dataset) -> Dict[str, Any]:
+        """Run validation on dataset."""
+        if dataset is None:
+            return {"error": "No validation data provided"}
+        
+        if self.model is None:
+            self.setup()
+        
+        dataloader = DataLoader(
+            dataset,
+            batch_size=self.training_config.eval_batch_size,
+            shuffle=False,
+            num_workers=0,
+            pin_memory=torch.cuda.is_available()
+        )
+        
+        eval_metrics = self._eval_epoch(dataloader, "validation")
+        
+        return {
+            "loss": eval_metrics.loss,
+            "perplexity": eval_metrics.perplexity,
+            "accuracy": eval_metrics.accuracy,
+            "num_examples": len(dataset)
+        }
         with open(model_dir / "model_config.json", 'w') as f:
             json.dump(asdict(self.model_config), f, indent=2)
         

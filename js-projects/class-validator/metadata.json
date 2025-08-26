@@ -1,0 +1,28 @@
+{
+  "name": "class-validator",
+  "full_name": "typestack/class-validator",
+  "description": "Decorator-based property validation for classes.",
+  "stars": 11506,
+  "language": "TypeScript",
+  "url": "https://github.com/typestack/class-validator",
+  "topics": [
+    "decorators",
+    "typescript",
+    "validation",
+    "validator"
+  ],
+  "mutation_score": 70,
+  "mutation_analysis": {
+    "arithmetic_ops": 223,
+    "logical_ops": 12,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 70,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T14:17:23.419899",
+  "selected_for": "mutation_testing_training_data"
+}

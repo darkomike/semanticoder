@@ -1,0 +1,28 @@
+{
+  "name": "datastructures-in-javascript",
+  "full_name": "kamranahmedse/datastructures-in-javascript",
+  "description": "Illustrated Data Structures \u2014 Video Series",
+  "stars": 191,
+  "language": "JavaScript",
+  "url": "https://github.com/kamranahmedse/datastructures-in-javascript",
+  "topics": [
+    "computer-science",
+    "computer-science-algorithms",
+    "data-structures",
+    "data-structures-and-algorithms"
+  ],
+  "mutation_score": 80,
+  "mutation_analysis": {
+    "arithmetic_ops": 96,
+    "logical_ops": 9,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 80,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T13:04:42.441262",
+  "selected_for": "mutation_testing_training_data"
+}

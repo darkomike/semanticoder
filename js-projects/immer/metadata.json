@@ -1,0 +1,17 @@
+{
+  "name": "immer",
+  "full_name": "immerjs/immer",
+  "description": "Create the next immutable state by mutating the current one",
+  "stars": 28530,
+  "language": "JavaScript",
+  "url": "https://github.com/immerjs/immer",
+  "topics": [
+    "immutable",
+    "immutables",
+    "reducer",
+    "redux",
+    "state-tree"
+  ],
+  "downloaded_at": "2025-08-10T12:40:58.747965",
+  "files_extracted": 45
+}

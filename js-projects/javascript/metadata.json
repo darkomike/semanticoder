@@ -1,0 +1,26 @@
+{
+  "name": "javascript",
+  "full_name": "airbnb/javascript",
+  "description": "JavaScript Style Guide",
+  "stars": 147246,
+  "language": "JavaScript",
+  "url": "https://github.com/airbnb/javascript",
+  "topics": [
+    "arrow-functions",
+    "es2015",
+    "es2016",
+    "es2017",
+    "es2018",
+    "es6",
+    "eslint",
+    "javascript",
+    "linting",
+    "naming-conventions",
+    "style-guide",
+    "style-linter",
+    "styleguide",
+    "tc39"
+  ],
+  "downloaded_at": "2025-08-10T11:12:14.929731",
+  "files_extracted": 28
+}

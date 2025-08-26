@@ -1,0 +1,16 @@
+{
+  "name": "react",
+  "full_name": "typescript-cheatsheets/react",
+  "description": "Cheatsheets for experienced React developers getting started with TypeScript",
+  "stars": 46521,
+  "language": "JavaScript",
+  "url": "https://github.com/typescript-cheatsheets/react",
+  "topics": [
+    "cheatsheet",
+    "guide",
+    "react",
+    "typescript"
+  ],
+  "downloaded_at": "2025-08-10T11:56:17.161940",
+  "files_extracted": 6
+}

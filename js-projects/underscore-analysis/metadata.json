@@ -1,0 +1,26 @@
+{
+  "name": "underscore-analysis",
+  "full_name": "lessfish/underscore-analysis",
+  "description": "\u3010NO LONGER UPDATE\u3011underscore-1.8.3.js \u6e90\u7801\u89e3\u8bfb & \u7cfb\u5217\u6587\u7ae0\uff08\u5b8c\uff09",
+  "stars": 3954,
+  "language": "JavaScript",
+  "url": "https://github.com/lessfish/underscore-analysis",
+  "topics": [
+    "javascript",
+    "underscore"
+  ],
+  "mutation_score": 50,
+  "mutation_analysis": {
+    "arithmetic_ops": 903,
+    "logical_ops": 246,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 50,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T14:58:35.817147",
+  "selected_for": "mutation_testing_training_data"
+}

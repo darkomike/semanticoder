@@ -1,0 +1,14 @@
+{
+  "name": "nginx-proxy-manager",
+  "full_name": "NginxProxyManager/nginx-proxy-manager",
+  "description": "Docker container for managing Nginx proxy hosts with a simple, powerful interface",
+  "stars": 27930,
+  "language": "JavaScript",
+  "url": "https://github.com/NginxProxyManager/nginx-proxy-manager",
+  "topics": [
+    "nginx",
+    "nginx-proxy"
+  ],
+  "downloaded_at": "2025-08-10T12:47:00.773069",
+  "files_extracted": 165
+}

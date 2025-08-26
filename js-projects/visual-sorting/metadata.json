@@ -1,0 +1,42 @@
+{
+  "name": "visual-sorting",
+  "full_name": "mszula/visual-sorting",
+  "description": "\ud83d\udd2e \ud83d\udd08 Visual Sorting (aka \"The Sound Of Sorting\") is a tool that provides a visualization of sorting algorithms, accompanied by an auditory experience. ",
+  "stars": 595,
+  "language": "TypeScript",
+  "url": "https://github.com/mszula/visual-sorting",
+  "topics": [
+    "bitonic-sort",
+    "bubble-sort",
+    "daisyui",
+    "heap-sort",
+    "insertion-sort",
+    "merge-sort",
+    "quick-sort",
+    "radix-sort",
+    "selection-sort",
+    "shell-sort",
+    "sort-algorithms",
+    "sorting",
+    "sorting-algorithms",
+    "sorting-algorithms-implemented",
+    "sorting-visualization",
+    "sorting-visualizer",
+    "svelte",
+    "typescript"
+  ],
+  "mutation_score": 80,
+  "mutation_analysis": {
+    "arithmetic_ops": 25,
+    "logical_ops": 0,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 80,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T13:16:07.671564",
+  "selected_for": "mutation_testing_training_data"
+}

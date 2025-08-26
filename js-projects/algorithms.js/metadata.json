@@ -1,0 +1,30 @@
+{
+  "name": "algorithms.js",
+  "full_name": "felipernb/algorithms.js",
+  "description": "Atwood's Law applied to CS101 - Classic algorithms and data structures implemented in JavaScript",
+  "stars": 3722,
+  "language": "JavaScript",
+  "url": "https://github.com/felipernb/algorithms.js",
+  "topics": [
+    "algorithms",
+    "binary-trees",
+    "data-structures",
+    "graph",
+    "javascript",
+    "sorting-algorithms"
+  ],
+  "mutation_score": 80,
+  "mutation_analysis": {
+    "arithmetic_ops": 535,
+    "logical_ops": 114,
+    "conditionals": 0,
+    "loops": 0,
+    "functions": 0,
+    "assignments": 0,
+    "file_analysis": [],
+    "total_score": 80,
+    "avg_score_per_file": 0.0
+  },
+  "downloaded_at": "2025-08-16T11:50:51.805397",
+  "selected_for": "mutation_testing_training_data"
+}
